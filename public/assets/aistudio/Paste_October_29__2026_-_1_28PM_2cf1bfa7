@@ -1,0 +1,1135 @@
+# SMARTASANI.PK — COMPLETE E-COMMERCE WEBSITE MASTER PROMPT
+## STRICT SCREENSHOT-MATCHING DESIGN + FULL FUNCTIONAL ADMIN PANEL
+
+### 1. ROLE AND OBJECTIVE
+
+Act as a senior full-stack e-commerce developer, premium UI/UX designer, Shopify-style store architect, database engineer, security specialist, and conversion optimization expert.
+
+Build a complete, production-oriented e-commerce website for **SmartAsani.pk**, selling kitchen gadgets, smart home products, home organization products, and other useful problem-solving gadgets in Pakistan.
+
+I have supplied a reference screenshot showing the exact visual design I want.
+
+**CRITICAL REQUIREMENT: Use my uploaded screenshot as the primary and strict visual reference.** Reproduce its overall layout, proportions, colors, spacing, typography hierarchy, product card design, header, navigation, banners, category icons, buttons, and admin dashboard appearance as closely as reasonably possible.
+
+Do not replace the reference with a different template, a generic Shopify theme, or your own unrelated design concept.
+
+Adapt the screenshot's layout and design to my actual store name, products, prices, categories, and functional requirements.
+
+Build two connected applications:
+
+1. A premium customer-facing storefront.
+2. A secure, fully functional administration panel.
+
+The final result must be a real application backed by persistent data, not a static mockup.
+
+Before making any changes, inspect the existing project, identify its framework, database, authentication, current routes, and existing functionality. Preserve working components and existing business data wherever possible.
+
+---
+
+# 2. STRICT VISUAL REFERENCE — FOLLOW THE UPLOADED SCREENSHOT
+
+Recreate the reference image's visual language and page composition.
+
+### Overall visual identity
+
+Use the following colors:
+
+- Primary orange: `#FF4B20`
+- Deep forest green: `#075C43`
+- Dark green: `#063D31`
+- White: `#FFFFFF`
+- Warm ivory: `#FFF8EF`
+- Soft cream: `#F5E8D8`
+- Dark text: `#202020`
+- Light gray: `#F3F4F3`
+
+Use orange for primary purchase buttons, sale labels, highlighted text, and promotional accents.
+
+Use dark green for announcement bars, navigation accents, trust elements, major promotional banners, and the admin dashboard sidebar.
+
+Use white and warm ivory for the main storefront backgrounds.
+
+### Typography
+
+Use a bold, modern sans-serif font such as Inter or Manrope.
+
+Match the reference's:
+- Large, bold promotional headlines.
+- Black and orange headline contrast.
+- Compact product titles.
+- Highly visible prices.
+- Small, readable category labels.
+- Clear dashboard metrics.
+- Consistent text hierarchy.
+
+### Layout rules
+
+- Preserve the reference's overall visual arrangement.
+- Use a slim green announcement bar.
+- Place the logo, search bar, account, wishlist, and cart in one horizontal header.
+- Put the main category navigation beneath the header.
+- Use a large promotional hero with text on the left and a product lifestyle image on the right.
+- Place trust badges immediately below the hero.
+- Use circular category images or icons.
+- Use colorful product cards with orange Add to Cart buttons.
+- Alternate large promotional banners with product grids.
+- Include a Shop by Category section.
+- Include a Recent Orders table in the admin area.
+- Use a dark navy-green admin sidebar with a clean, light dashboard workspace.
+
+Do not turn the homepage into a minimalist luxury layout with oversized empty spaces. The supplied reference is colorful, information-rich, promotional, and commerce-focused. Preserve that character while improving alignment, image quality, and consistency.
+
+Avoid excessive gradients, random colors, unrelated illustrations, and unnecessary design changes.
+
+---
+
+# 3. STORE BRAND AND BUSINESS SETTINGS
+
+Store name: SmartAsani.pk
+
+Tagline: Smart Gadgets for Easy Life
+
+Business category: Kitchen Gadgets and Other Useful Gadgets.
+
+Target market: Pakistan.
+
+Currency: PKR (Rs.).
+
+Primary payment method: Cash on Delivery (COD).
+
+Additional payment methods: Configurable online payment gateways, activated only after genuine provider integration.
+
+Business model: E-commerce with support for dropshipping suppliers and manual fulfilment.
+
+Customer-facing language: Simple English, with future support for Urdu.
+
+Shipping offer: Free Shipping Across Pakistan, subject to configured shipping terms.
+
+Replacement offer: 7-Day Replacement Policy for eligible claims, subject to applicable law.
+
+---
+
+# 4. FRONTEND HEADER AND NAVIGATION
+
+Recreate the reference screenshot's header structure.
+
+### Announcement bar
+
+Create a slim deep-green strip displaying:
+
+- Free Delivery All Over Pakistan.
+- Cash on Delivery.
+- 7-Day Easy Replacement.
+- 24/7 Support, only if genuinely available.
+- Track Order.
+
+Use small icons and separators, matching the screenshot.
+
+All messages must link to the appropriate page or action.
+
+### Main header
+
+Include:
+
+- SmartAsani.pk logo with orange and black/green styling.
+- Tagline: Smart Gadgets for Easy Life.
+- Wide search bar.
+- Search submit button in orange.
+- Customer account.
+- Wishlist.
+- Shopping cart with a live item count.
+
+Search placeholder:
+
+"Search kitchen gadgets, home decor, smart home..."
+
+### Navigation bar
+
+Use a green All Categories dropdown button followed by:
+
+- Kitchen Gadgets
+- Home Decor
+- Smart Home
+- Storage & Organizers
+- Appliances
+- Lighting
+- Deals
+
+The All Categories dropdown must display the categories stored in the database.
+
+Category links must navigate to real collection pages.
+
+On mobile, collapse the navigation into a responsive drawer with working category links and search.
+
+---
+
+# 5. HOMEPAGE — MATCH THE REFERENCE TEMPLATE
+
+Implement the following sections in the same sequence as the uploaded screenshot.
+
+## Section A: Promotional hero banner
+
+Use a wide, visually rich banner with a warm kitchen background and a large, realistic product photograph.
+
+Place the headline on the left and the product composition on the right.
+
+Headline:
+
+"Smart Kitchen, Happier Home"
+
+Supporting copy:
+
+"Premium Kitchen Gadgets & Stylish Home Essentials for a Smarter, Easier Lifestyle."
+
+Primary CTA:
+
+"Shop Now"
+
+Promotion badge:
+
+"UP TO 50% OFF"
+
+Only display discounts that are genuinely configured in the admin panel. If no promotion exists, show a non-discount message such as "Discover Smart Deals".
+
+The hero should feel colorful, welcoming, and professionally art-directed.
+
+Use genuine product images or clearly identified placeholders until actual product photography is available.
+
+## Section B: Trust badges
+
+Immediately below the hero, create four horizontally aligned service badges:
+
+1. Free Delivery — All Over Pakistan.
+2. Cash on Delivery — Pay at Your Door.
+3. 7-Day Replacement — Hassle-Free Support.
+4. Premium Quality — Carefully Selected Products.
+
+Use circular or compact illustrated icons matching the screenshot.
+
+Each badge must be responsive and readable on mobile.
+
+Do not promise services that the business cannot provide. Make these statements editable in the admin panel.
+
+## Section C: Circular category navigation
+
+Create a horizontal category strip featuring circular product images or category icons.
+
+Initial categories:
+
+- Kitchen Gadgets
+- Home Decor
+- Smart Home
+- Storage & Organizers
+- Appliances
+- Lighting
+- Bathroom
+- Office Gadgets
+- Deals
+
+Each category must have:
+- A circular thumbnail.
+- A short category name.
+- A real link to the category page.
+
+The list must be generated from active categories in the database. Use horizontal scrolling on mobile.
+
+## Section D: Two promotional category banners
+
+Create two side-by-side promotional cards matching the screenshot.
+
+### Banner 1: Kitchen Gadgets
+
+Headline:
+
+"Make Cooking Easier & Faster"
+
+CTA: "Shop Kitchen"
+
+Use an attractive kitchen gadget photograph and an orange or dark CTA button.
+
+### Banner 2: Home Decor
+
+Headline:
+
+"Stylish Home Decor, Beautiful Spaces"
+
+CTA: "Shop Home Decor"
+
+Use a premium, realistic home interior image.
+
+Both banners must be editable through the admin content management system.
+
+## Section E: Trending products
+
+Heading:
+
+"Trending Products"
+
+Provide category filters above the product grid:
+
+- All
+- Kitchen Gadgets
+- Home Decor
+- Smart Home
+- Appliances
+- Lighting
+- View All
+
+The filter must actually change the displayed products.
+
+### Product cards
+
+Recreate the screenshot's compact, colorful product cards with:
+
+- Large product image.
+- Product name.
+- Price in PKR.
+- Comparison-at price when valid.
+- Discount badge when configured.
+- Best Seller or New Arrival badge when supported by actual data.
+- Genuine ratings when available.
+- Wishlist button.
+- Orange Add to Cart button.
+
+Use five columns on wide desktop screens when the cards remain readable, three columns on tablets, and two columns on mobile.
+
+Never fabricate reviews, sales counts, discounts, or popularity data.
+
+## Section F: Wide promotional banner
+
+Create a full-width, dark green lifestyle banner with product photography on the right.
+
+Headline:
+
+"Upgrade Your Home With Smart Gadgets"
+
+Supporting text:
+
+"Practical • Modern • Affordable"
+
+CTA: "Shop All Deals"
+
+Add a limited-time badge only when a genuine promotion with an expiration date exists.
+
+The banner must be editable from the admin panel.
+
+## Section G: Shop by Category
+
+Create a row of image-based category cards matching the screenshot.
+
+Each card includes:
+- Category image.
+- Category name.
+- Product count based on actual published products.
+- View Category link.
+
+Initial categories should include Kitchen Gadgets, Home Decor, Storage & Organizers, Smart Home, Appliances, and Lighting.
+
+Product counts must be generated from actual database records.
+
+## Section H: Additional homepage sections
+
+Add these below the screenshot's main promotional sections while preserving the established visual style:
+
+- Best Sellers.
+- New Arrivals.
+- Why Choose SmartAsani.pk.
+- Frequently Asked Questions.
+- Newsletter subscription.
+- Footer.
+
+Do not make these additions visually conflict with the screenshot's design.
+
+### Footer
+
+Use a structured footer containing:
+
+- SmartAsani.pk logo and tagline.
+- Shop categories.
+- Customer support.
+- Track Your Order.
+- Shipping Policy.
+- Return and Replacement Policy.
+- Privacy Policy.
+- Terms of Service.
+- Contact details.
+- Social media links.
+- Newsletter subscription.
+
+Make footer content editable from the admin panel.
+
+---
+
+# 6. PRODUCT DETAIL PAGE — MATCH THE SCREENSHOT
+
+Create a product detail page matching the reference's structure.
+
+### Layout
+
+Desktop:
+- Large image gallery on the left.
+- Product details on the right.
+- Product thumbnails beneath the main image.
+- Related products in a separate area.
+- Trust badges below the main product information.
+
+### Product information
+
+Display:
+- Product title.
+- Short description.
+- Actual price.
+- Valid comparison-at price.
+- Genuine discount percentage.
+- Inventory status.
+- Product variants.
+- Quantity selector.
+- Wishlist.
+- Add to Cart.
+- Buy Now.
+- Key benefits.
+- Product specifications.
+- Delivery information.
+- Payment options.
+- Replacement policy.
+- Related products.
+- Reviews, when available.
+
+Use orange for Add to Cart and deep green for Buy Now, consistent with the screenshot.
+
+Display:
+
+"FREE SHIPPING + CASH ON DELIVERY AVAILABLE"
+
+### Initial products
+
+1. Mini Rechargeable Garlic & Vegetable Chopper — Rs. 1,399.
+2. Wireless Motion Sensor LED Light — Rs. 1,299.
+3. Multi-Functional Vegetable Cutter & Slicer — Rs. 1,499.
+4. Mini Portable Handheld Sealing Machine — Rs. 999.
+
+Use these as the initial catalog. Allow the administrator to create unlimited additional products.
+
+All technical specifications must match the actual product supplied. Do not invent waterproof ratings, charging capabilities, battery life, or other claims.
+
+---
+
+# 7. CATEGORY PAGE
+
+Match the category page shown in the reference screenshot.
+
+Include:
+- Breadcrumb navigation.
+- Category title.
+- Category description.
+- Product count.
+- Product grid.
+- Sidebar category navigation on desktop.
+- Mobile filter drawer.
+- Sorting controls.
+- Price filter.
+- Brand filter, if brand data exists.
+- In-stock filter.
+- Availability filter.
+- Pagination.
+
+Sorting options:
+
+- Featured.
+- Popularity based on actual sales.
+- Price: Low to High.
+- Price: High to Low.
+- Newest.
+
+All filters must query the actual database and work together correctly.
+
+When no products match, display a clear empty state and a button to clear filters.
+
+---
+
+# 8. SHOPPING CART
+
+Recreate the screenshot's compact, clean cart layout.
+
+Include:
+- Product thumbnail.
+- Product title.
+- Selected variant.
+- Unit price.
+- Quantity controls.
+- Remove item.
+- Subtotal.
+- Discount code.
+- Shipping charges.
+- Total.
+- Proceed to Checkout.
+- Continue Shopping.
+
+The cart must update immediately when the customer changes quantities.
+
+Persist cart data for supported guest and logged-in sessions.
+
+Revalidate all prices, stock, discounts, and totals on the server during checkout.
+
+---
+
+# 9. CHECKOUT AND PAYMENT SYSTEM
+
+Create a fully functional checkout page with a clean multi-step structure matching the screenshot.
+
+Steps:
+
+1. Information.
+2. Shipping.
+3. Payment.
+
+### Customer fields
+
+- Full name.
+- Pakistani mobile number.
+- Email address, where appropriate.
+- Province.
+- City.
+- Area.
+- Complete delivery address.
+- Postal code, where available.
+- Optional delivery instructions.
+
+### Cash on Delivery
+
+Enable COD as the initial payment option.
+
+Display:
+
+"Cash on Delivery — Pay at Your Door."
+
+Show the complete order summary and final payable amount.
+
+Allow COD availability to be configured by delivery area and order value.
+
+### Online payments
+
+Create an extensible payment system for supported payment gateways.
+
+The payment workflow must include server-side verification, transaction references, failure handling, refund records, and webhook handling when supported by the provider.
+
+Do not simulate successful payments. If credentials are missing, keep online payment methods disabled and use COD.
+
+### Order creation
+
+After the customer confirms an order:
+
+- Validate the order on the server.
+- Confirm prices and inventory.
+- Apply valid discounts.
+- Calculate shipping and final totals.
+- Generate a unique order number.
+- Save the order in the database.
+- Reserve or update inventory safely.
+- Record the payment method and payment status.
+- Display an order confirmation page.
+
+Prevent duplicate order submissions.
+
+---
+
+# 10. ORDER TRACKING
+
+Create an order tracking page matching the reference screenshot.
+
+Display a visual order progress timeline:
+
+- Order Placed.
+- Processing.
+- Shipped.
+- Out for Delivery.
+- Delivered.
+
+Show:
+- Order number.
+- Order date.
+- Product details.
+- Courier name.
+- Tracking number.
+- Latest status.
+- Estimated delivery, where available.
+
+Use actual order and shipment records.
+
+Provide secure guest order lookup without exposing another customer's personal information.
+
+---
+
+# 11. MOBILE RESPONSIVENESS
+
+The screenshot includes mobile storefront views. Reproduce the same visual identity on mobile.
+
+Implement:
+
+- Responsive header.
+- Search.
+- Mobile category navigation.
+- Compact product cards.
+- Two-column product grids.
+- Mobile cart.
+- Mobile checkout.
+- Mobile order tracking.
+- Touch-friendly buttons.
+- Responsive admin navigation.
+
+No horizontal overflow, broken image layouts, or unreadable text.
+
+The mobile design must retain the orange, green, white, and cream color system.
+
+---
+
+# 12. ADMIN PANEL — MATCH THE SCREENSHOT
+
+Create a separate, secure admin application at `/admin`.
+
+The admin panel must follow the screenshot's design:
+
+- Dark navy/green sidebar.
+- SmartAsani.pk admin branding.
+- Light dashboard workspace.
+- Compact colorful KPI cards.
+- Sales charts.
+- Order status chart.
+- Recent order table.
+- Product management table.
+- Orange primary action buttons.
+- Green status indicators.
+- Responsive navigation.
+
+Do not create only a dashboard illustration. All metrics, tables, filters, and actions must be connected to real backend data.
+
+## 12.1 Admin sidebar
+
+Create these modules:
+
+1. Dashboard.
+2. Orders.
+3. Products.
+4. Categories.
+5. Customers.
+6. Users & Staff.
+7. Inventory.
+8. Suppliers.
+9. Discounts & Offers.
+10. Shipping & Couriers.
+11. Payments.
+12. COD Reconciliation.
+13. Returns & Refunds.
+14. Marketing.
+15. Analytics.
+16. Reviews.
+17. Content Management.
+18. Store Settings.
+
+Only show modules allowed by the logged-in user's permissions.
+
+## 12.2 Dashboard statistics
+
+At the top of the dashboard, show:
+
+- Total Sales.
+- Today's Sales.
+- Total Orders.
+- Pending Orders.
+- Total Customers.
+- Total Products.
+- Gross Profit.
+- Net Profit.
+- Average Order Value.
+- Low-Stock Products.
+
+### Sales chart
+
+Create date filters for:
+- Today.
+- Yesterday.
+- Last 7 Days.
+- Last 30 Days.
+- This Month.
+- Last Month.
+- Custom Date Range.
+
+Show sales and order counts over the selected period.
+
+### Order status chart
+
+Show counts for:
+- Pending.
+- Processing.
+- Shipped.
+- Delivered.
+- Cancelled.
+- Returned.
+
+### Recent orders table
+
+Include:
+- Order number.
+- Customer.
+- Product summary.
+- Amount.
+- Payment method.
+- Order status.
+- Date.
+- View action.
+
+Clicking View must open the actual order detail page.
+
+### Best-selling products
+
+Show products ranked by real sales quantity or revenue, with the ranking method clearly defined.
+
+### Important financial rules
+
+Calculate:
+
+Gross Profit = Net Product Revenue − Cost of Goods Sold.
+
+Net Profit = Net Product Revenue − Cost of Goods Sold − Recorded Operating Expenses − Applicable Shipping Costs − Payment Fees − Other Recorded Costs, using a consistent accounting definition that prevents double-counting refunds or expenses.
+
+Record supplier costs, delivery costs, packaging costs, advertising expenses, refunds, and other applicable expenses.
+
+Separate COD payment collection from courier remittance.
+
+If expense or supplier cost data is missing, label profit as estimated or incomplete rather than inventing figures.
+
+Cancelled orders and unpaid orders must not be incorrectly counted as completed sales.
+
+All dashboard statistics must be calculated from persistent database records.
+
+---
+
+# 13. PRODUCT CRUD — ADD, EDIT, DELETE
+
+Implement a fully functional product management system.
+
+The administrator must be able to:
+
+- Add products.
+- Edit products.
+- Delete products.
+- Duplicate products.
+- Archive products.
+- Publish and unpublish products.
+- Upload multiple product images.
+- Reorder product images.
+- Set product names and descriptions.
+- Set prices and comparison prices.
+- Set supplier costs.
+- Set SKUs.
+- Manage variants.
+- Assign categories.
+- Manage tags.
+- Manage inventory.
+- Set stock thresholds.
+- Add supplier links.
+- Add weight and dimensions.
+- Configure shipping information.
+- Edit SEO titles and meta descriptions.
+- Import and export CSV.
+- Bulk update products.
+
+The product table must include search, filters, pagination, sorting, status labels, and bulk actions.
+
+Every change must persist in the database and appear on the storefront.
+
+Before deletion, show a confirmation dialog. Handle historical orders safely by preserving their order-item snapshots.
+
+---
+
+# 14. CATEGORY CRUD — ADD, EDIT, DELETE
+
+Implement a fully functional category management system.
+
+The administrator must be able to:
+
+- Create a category.
+- Edit a category.
+- Delete a category.
+- Upload a category image.
+- Set a category name.
+- Set a description.
+- Set a URL handle.
+- Change display order.
+- Assign products.
+- Publish or unpublish a category.
+- Set SEO fields.
+- Search categories.
+- View actual product counts.
+
+Deleting a category must not accidentally delete all associated products.
+
+Require confirmation and provide a safe reassignment or unassignment process.
+
+All category updates must be reflected in navigation, homepage category sections, and category pages.
+
+---
+
+# 15. ADMIN USER MANAGEMENT
+
+Implement secure admin and staff account management.
+
+Authorized owners must be able to:
+
+- Add staff users.
+- Assign roles.
+- Activate or deactivate users.
+- Change permitted roles.
+- Send secure invitations.
+- Provide password setup and recovery flows.
+- View account status.
+- Review staff activity logs.
+
+Roles:
+
+- Owner.
+- Administrator.
+- Order Manager.
+- Product Manager.
+- Customer Support.
+- Analyst.
+
+Enforce permissions on the backend for every protected action.
+
+Never expose user passwords or create a public administrator registration route.
+
+---
+
+# 16. ORDER MANAGEMENT
+
+Implement complete order management with:
+
+- Search.
+- Filters.
+- Sorting.
+- Pagination.
+- Order detail view.
+- Customer details.
+- Product and variant details.
+- Price snapshots.
+- Discounts.
+- Shipping charges.
+- Payment method.
+- Payment status.
+- Fulfilment status.
+- Tracking number.
+- Courier assignment.
+- Internal notes.
+- Order status history.
+- Invoice printing.
+- Packing slips.
+- CSV export.
+- Cancellation.
+- Return and refund management.
+
+Order statuses:
+
+Pending Confirmation, Confirmed, Processing, Packed, Dispatched, Delivered, Cancelled, Failed Delivery, Returned, Refund Pending, and Refunded.
+
+Keep order status, payment status, and fulfilment status separate.
+
+Record status changes in an audit log.
+
+---
+
+# 17. INVENTORY AND DROPSHIPPING
+
+Include:
+- Stock tracking.
+- Variant-level inventory.
+- Low-stock alerts.
+- Stock adjustments.
+- Inventory movement history.
+- Supplier availability.
+- Inventory reservation.
+- Safe stock release after cancellation.
+- Supplier purchase references.
+- Manual fulfilment.
+- Courier dispatch records.
+- Tracking information.
+- Supplier cost.
+- Shipping cost.
+- Profit estimates.
+
+Distinguish supplier-managed availability from stock physically held by the store.
+
+Manual supplier fulfilment must work without an external API. Clearly label any supplier integration that requires configuration.
+
+---
+
+# 18. CUSTOMER MANAGEMENT
+
+Create customer profiles containing:
+
+- Customer name.
+- Contact information.
+- Delivery addresses.
+- Order history.
+- Actual completed spending.
+- Customer tags.
+- Internal notes.
+- Account status.
+- Communication preferences.
+
+Allow authorized staff to search and manage customer records.
+
+Customers must only access their own accounts, addresses, and orders.
+
+---
+
+# 19. DISCOUNTS, DEALS, AND PROMOTIONS
+
+Build an admin-controlled promotions system.
+
+Allow:
+- Percentage discounts.
+- Fixed-amount discounts.
+- Product-specific discounts.
+- Category-specific discounts.
+- Free-shipping promotions.
+- Minimum order values.
+- Expiration dates.
+- Usage limits.
+- First-order discounts.
+- Active and inactive promotions.
+
+Use the configured promotions to control homepage deal banners, product sale badges, and valid comparison prices.
+
+Never show a fake discount or countdown timer.
+
+---
+
+# 20. SHIPPING AND COD MANAGEMENT
+
+Create shipping configuration for Pakistan.
+
+Include:
+- Province and city rules.
+- Free-shipping settings.
+- Flat shipping rates.
+- Order-value thresholds.
+- Courier assignment.
+- Tracking numbers.
+- Delivery status.
+- Failed delivery records.
+- Return shipments.
+- Shipping cost recording.
+- COD amounts due.
+- Cash collected.
+- Courier remittances.
+- COD reconciliation reports.
+
+Default delivery estimate: 3–5 business days after order confirmation, subject to the actual courier service and destination.
+
+Keep courier API integration optional until valid credentials are supplied and tested.
+
+---
+
+# 21. RETURNS AND REFUNDS
+
+Implement a return management system with:
+
+- Return request.
+- Customer and order references.
+- Reason for request.
+- Photo or video evidence.
+- Approval or rejection.
+- Replacement order.
+- Return tracking.
+- Refund amount.
+- Refund method.
+- Refund status.
+- Internal notes.
+- Customer notifications.
+- Audit history.
+
+Support the advertised 7-day replacement policy for eligible requests, subject to applicable law.
+
+Do not claim that a refund has been paid until the relevant payment or accounting process confirms it.
+
+---
+
+# 22. ABOUT, POLICY, AND CONTENT PAGES
+
+Create editable pages for:
+
+- About Us.
+- Contact Us.
+- Shipping & Delivery Policy.
+- Return & Refund Policy.
+- Privacy Policy.
+- Terms of Service.
+- FAQs.
+- Track Your Order.
+
+Allow authorized administrators to edit homepage text, hero banners, promotional images, category sections, footer links, and contact details.
+
+Changes must persist and appear on the frontend after publication.
+
+---
+
+# 23. DATABASE AND TECHNICAL ARCHITECTURE
+
+Use a consistent, secure technology stack.
+
+Preferred stack:
+- React and TypeScript frontend.
+- Reusable responsive UI components.
+- Secure backend APIs or cloud functions.
+- Firebase Authentication or an equivalent authentication system.
+- Cloud Firestore or another suitable persistent database.
+- Secure object storage for images.
+- Production-capable hosting.
+
+Inspect and preserve the existing stack if it already works correctly.
+
+Create appropriate data models for:
+
+Users, Roles, Permissions, Customers, Addresses, Products, Variants, Categories, Collections, Inventory, Orders, Order Items, Payments, Fulfilments, Shipments, Suppliers, Discounts, Expenses, Returns, Replacements, Refunds, Reviews, Store Settings, Notifications, and Audit Logs.
+
+Use database transactions or equivalent safeguards for checkout, inventory updates, and discount redemption.
+
+All critical data must persist after page refresh and server restart.
+
+Never use hardcoded arrays as the permanent source for products, orders, users, or dashboard metrics.
+
+---
+
+# 24. SECURITY REQUIREMENTS
+
+Implement:
+
+- Secure authentication.
+- Server-side role-based authorization.
+- Protected admin routes and APIs.
+- Customer data isolation.
+- Server-side price and inventory validation.
+- Secure account recovery.
+- Input validation.
+- File upload validation.
+- Rate limiting where appropriate.
+- Audit logs for sensitive actions.
+- Secure secret storage.
+- Safe error handling.
+- Appropriate database access rules.
+
+Never expose API secrets, service account credentials, payment tokens, or administrator passwords in frontend code.
+
+Never store raw payment card details.
+
+---
+
+# 25. SEO, PERFORMANCE, AND ACCESSIBILITY
+
+Implement:
+
+- SEO titles and meta descriptions.
+- Clean product and category URLs.
+- Canonical URLs.
+- Sitemap.
+- Robots.txt.
+- Product structured data.
+- Breadcrumb structured data.
+- Image alt text.
+- Semantic headings.
+- Optimized images.
+- Lazy loading.
+- Appropriate caching.
+- Accessible controls.
+- Responsive layouts.
+- Fast mobile loading.
+
+Keep the exact reference design while making the implementation responsive and performant.
+
+---
+
+# 26. REQUIRED ACCEPTANCE TESTS
+
+Before declaring the application complete, verify all of these:
+
+1. Admin can add, edit, and delete products.
+2. Admin can add, edit, and delete categories.
+3. Admin can create and manage authorized users.
+4. The dashboard displays real daily sales.
+5. The dashboard displays accurate pending-order counts.
+6. Profit reports use recorded costs and expenses.
+7. Category navigation displays actual categories.
+8. Product filters and sorting work.
+9. Cart quantities and totals work.
+10. COD checkout creates a persistent order.
+11. Online payments work only with a configured provider.
+12. Inventory updates safely.
+13. Admin can update order status.
+14. Tracking numbers can be recorded.
+15. Supplier fulfilment can be managed.
+16. Discounts are validated correctly.
+17. Returns and replacements can be managed.
+18. Customer information is protected.
+19. Admin permissions are enforced server-side.
+20. All important buttons and forms work.
+21. The storefront and dashboard work on mobile.
+22. Data persists after refresh.
+23. No fake analytics or false payment confirmations appear.
+24. The final design visually matches the supplied reference screenshot.
+
+---
+
+# 27. PROJECT SAFETY AND IMPLEMENTATION ORDER
+
+This is an existing or intended business application. Avoid unnecessary destructive changes.
+
+Before modifying the project:
+
+1. Inspect the current source code and architecture.
+2. Identify existing database collections, tables, and schemas.
+3. Identify authentication and admin authorization.
+4. Identify existing routes, APIs, environment variables, and integrations.
+5. Create a backup or a version-control checkpoint.
+6. Preserve existing customer, product, order, and business data.
+7. Plan schema changes and migrations before applying them.
+8. Never delete the database, replace production credentials, or reset user accounts without explicit authorization.
+9. Never overwrite environment variables with invented values.
+10. Test important workflows before deployment.
+
+Implement in stages:
+
+Stage 1: Project inspection, backup, design system, and routing.
+
+Stage 2: Reference-matched header, homepage, categories, product cards, and banners.
+
+Stage 3: Product detail pages, search, filters, cart, and checkout.
+
+Stage 4: Authentication, admin dashboard, product CRUD, category CRUD, and user management.
+
+Stage 5: Orders, payments, inventory, shipping, suppliers, and COD reconciliation.
+
+Stage 6: Profit reporting, discounts, returns, refunds, and content management.
+
+Stage 7: Security testing, mobile testing, SEO, performance, and final visual comparison.
+
+Do not stop after generating the homepage or a dashboard mockup.
+
+If the environment has generation limits, continue in separate stages using the same project structure and database schema.
+
+---
+
+# FINAL DIRECTIVE
+
+Build SmartAsani.pk using the uploaded screenshot as the strict visual reference.
+
+Preserve the screenshot's orange-and-green identity, announcement bar, horizontal header, category navigation, promotional hero, trust badges, circular category icons, promotional banners, trending product cards, category grid, order management tables, and dark admin dashboard.
+
+Replace the reference's example content with SmartAsani.pk's real products, prices, categories, brand details, and business data.
+
+Implement all requested features as connected, working systems.
+
+Prioritize visual fidelity, premium product presentation, accurate financial reporting, secure administration, reliable checkout, and preservation of existing project data.
+
+Do not substitute a static demo for functional backend operations.
+
+Do not declare completion until the critical workflows have been implemented and tested.
