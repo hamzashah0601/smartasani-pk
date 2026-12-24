@@ -27,18 +27,18 @@ import {
 import { calculateGrossProfit, calculateNetProfit } from './ecommerce';
 
 const KEYS = {
-  PRODUCTS: 'smartasani_products_v1',
-  CATEGORIES: 'smartasani_categories_v1',
+  PRODUCTS: 'smartasani_products_v2',
+  CATEGORIES: 'smartasani_categories_v2',
   ORDERS: 'smartasani_orders_v1',
   DISCOUNTS: 'smartasani_discounts_v1',
   EXPENSES: 'smartasani_expenses_v1',
   COD_RECON: 'smartasani_cod_recon_v1',
   RETURNS: 'smartasani_returns_v1',
   STAFF: 'smartasani_staff_v1',
-  REVIEWS: 'smartasani_reviews_v1',
+  REVIEWS: 'smartasani_reviews_v2',
   SETTINGS: 'smartasani_settings_v1',
-  CART: 'smartasani_cart_v1',
-  WISHLIST: 'smartasani_wishlist_v1',
+  CART: 'smartasani_cart_v2',
+  WISHLIST: 'smartasani_wishlist_v2',
   ADMIN_PIN: 'smartasani_admin_pin_v1',
   CLEAN_FLAG: 'smartasani_clean_state_v2'
 };

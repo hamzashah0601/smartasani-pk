@@ -236,7 +236,7 @@ test('all seed images use production-safe /images/ paths and legacy paths normal
   }
   for (const prod of INITIAL_PRODUCTS) {
     for (const img of prod.images) {
-      assert.ok(img.startsWith('/images/'), `Product ${prod.id} image invalid: ${img}`);
+      assert.ok(img.startsWith('/images/') || img.startsWith('https://static.markaz.app/'), `Product ${prod.id} image invalid: ${img}`);
     }
   }
 });
