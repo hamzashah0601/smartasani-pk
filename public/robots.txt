@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smartasani-pk.netlify.app/sitemap.xml
