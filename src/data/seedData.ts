@@ -29,9 +29,9 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Home Decor',
     description: 'Aesthetic ambient lamps, wall accents, and cozy home accessories.',
     image: '/images/banner_home_decor_1793262567058.jpg',
-    productCount: 0,
+    productCount: 13,
     displayOrder: 2,
-    isPublished: false,
+    isPublished: true,
     iconName: 'Home'
   },
   {
@@ -73,9 +73,9 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Lighting',
     description: 'Under-cabinet LED strips, night lights, and magnetic emergency bars.',
     image: '/images/product_motion_sensor_light_1793262566362.jpg',
-    productCount: 0,
+    productCount: 13,
     displayOrder: 6,
-    isPublished: false,
+    isPublished: true,
     iconName: 'Sun'
   },
   {
@@ -95,9 +95,9 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Office Gadgets',
     description: 'Desk cable managers, ergonomic stands, and cup warmer plates.',
     image: '/images/banner_kitchen_gadgets_1793262565087.jpg',
-    productCount: 0,
+    productCount: 13,
     displayOrder: 8,
-    isPublished: false,
+    isPublished: true,
     iconName: 'Monitor'
   },
   {
@@ -106,7 +106,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Deals',
     description: 'Super value bundles and clearance discounts on trending gadgets.',
     image: '/images/hero_smart_kitchen_1793262564487.jpg',
-    productCount: 65,
+    productCount: 104,
     displayOrder: 9,
     isPublished: true,
     iconName: 'Tag'
@@ -3272,6 +3272,1839 @@ export const INITIAL_PRODUCTS: Product[] = [
     "Easy to use at home, no complicated setup",
     "Compact, space-saving design",
     "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-66",
+  "name": "Ayat Ul Kursi Wall Art Set Gold Frame 3Pc Modern Decor",
+  "slug": "ayat-ul-kursi-wall-art-set-gold-frame-3pc-modern-decor",
+  "category": "home-decor",
+  "categoryName": "Home Decor",
+  "shortDescription": "3-piece wooden Ayat Ul Kursi wall art set with gold frame and butterfly motifs.",
+  "description": "3-piece wooden Ayat Ul Kursi wall art set with gold frame and butterfly motifs. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1248,
+  "compareAtPrice": 1848,
+  "cogs": 948,
+  "sku": "SA-066",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1433-275-597848-product-1.jpg",
+    "https://static.markaz.app/pakistan/products/1433-275-597848-product-2.jpeg",
+    "https://static.markaz.app/pakistan/products/1433-275-597848-product-3.jpeg"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v66-std",
+      "name": "Standard",
+      "sku": "SA-066-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Ayat Ul Kursi Wall Art Set Gold Frame 3Pc Modern Decor",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "3-piece wooden Ayat Ul Kursi wall art set with gold frame and butterfly motifs.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-67",
+  "name": "Islamic Calligraphy Wall Art Set Black Gold 3D MDF 8x8",
+  "slug": "islamic-calligraphy-wall-art-set-black-gold-3d-mdf-8x8",
+  "category": "home-decor",
+  "categoryName": "Home Decor",
+  "shortDescription": "Black and gold 3D Islamic calligraphy wall art set, 3 round MDF pieces 8x8 inches.",
+  "description": "Black and gold 3D Islamic calligraphy wall art set, 3 round MDF pieces 8x8 inches. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1317,
+  "compareAtPrice": 1917,
+  "cogs": 1017,
+  "sku": "SA-067",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1261-275-666909-product-1.webp",
+    "https://static.markaz.app/pakistan/products/1261-275-666909-product-2.webp",
+    "https://static.markaz.app/pakistan/products/1261-275-666909-product-3.webp",
+    "https://static.markaz.app/pakistan/products/1261-275-666909-product-4.webp",
+    "https://static.markaz.app/pakistan/products/1261-275-666909-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v67-std",
+      "name": "Standard",
+      "sku": "SA-067-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Islamic Calligraphy Wall Art Set Black Gold 3D MDF 8x8",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Black and gold 3D Islamic calligraphy wall art set, 3 round MDF pieces 8x8 inches.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-68",
+  "name": "Ramadan Mubarak Islamic Wall Art Black Wooden Decor 11.5",
+  "slug": "ramadan-mubarak-islamic-wall-art-black-wooden-decor-11-5",
+  "category": "home-decor",
+  "categoryName": "Home Decor",
+  "shortDescription": "Black MDF Ramadan Mubarak wall decor with crescent and calligraphy, 11.5 inches.",
+  "description": "Black MDF Ramadan Mubarak wall decor with crescent and calligraphy, 11.5 inches. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1317,
+  "compareAtPrice": 1917,
+  "cogs": 1017,
+  "sku": "SA-068",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1261-275-498329-product-1262.jpg",
+    "https://static.markaz.app/pakistan/products/1261-275-498329-product-2.jpg",
+    "https://static.markaz.app/pakistan/products/1261-275-498329-product-3.jpg",
+    "https://static.markaz.app/pakistan/products/1261-275-498329-product-4.jpg",
+    "https://static.markaz.app/pakistan/products/1261-275-498329-product-5.jpg"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v68-std",
+      "name": "Standard",
+      "sku": "SA-068-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Ramadan Mubarak Islamic Wall Art Black Wooden Decor 11.5",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Black MDF Ramadan Mubarak wall decor with crescent and calligraphy, 11.5 inches.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-69",
+  "name": "Set of 3 Floral Wall Frames Teal Butterflies MDF Decor",
+  "slug": "set-of-3-floral-wall-frames-teal-butterflies-mdf-decor",
+  "category": "home-decor",
+  "categoryName": "Home Decor",
+  "shortDescription": "Set of 3 teal floral MDF wall frames with golden butterflies.",
+  "description": "Set of 3 teal floral MDF wall frames with golden butterflies. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1317,
+  "compareAtPrice": 1917,
+  "cogs": 1017,
+  "sku": "SA-069",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1261-275-672113-product-1.webp",
+    "https://static.markaz.app/pakistan/products/1261-275-672113-product-2.webp",
+    "https://static.markaz.app/pakistan/products/1261-275-672113-product-3.webp",
+    "https://static.markaz.app/pakistan/products/1261-275-672113-product-4.webp",
+    "https://static.markaz.app/pakistan/products/1261-275-672113-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v69-std",
+      "name": "Standard",
+      "sku": "SA-069-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Set of 3 Floral Wall Frames Teal Butterflies MDF Decor",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Set of 3 teal floral MDF wall frames with golden butterflies.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-70",
+  "name": "Multicolor Abstract Wall Art Set of 4 for Home Decor",
+  "slug": "multicolor-abstract-wall-art-set-of-4-for-home-decor",
+  "category": "home-decor",
+  "categoryName": "Home Decor",
+  "shortDescription": "Multicolor abstract wooden wall art set of 4 with motivational quotes.",
+  "description": "Multicolor abstract wooden wall art set of 4 with motivational quotes. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1248,
+  "compareAtPrice": 1848,
+  "cogs": 948,
+  "sku": "SA-070",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1433-275-595086-product-1.jpg",
+    "https://static.markaz.app/pakistan/products/1433-275-595086-product-2.jpg",
+    "https://static.markaz.app/pakistan/products/1433-275-595086-product-3.jpg"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v70-std",
+      "name": "Standard",
+      "sku": "SA-070-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Multicolor Abstract Wall Art Set of 4 for Home Decor",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Multicolor abstract wooden wall art set of 4 with motivational quotes.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-71",
+  "name": "Islamic Verse Design Wall Frame",
+  "slug": "islamic-verse-design-wall-frame",
+  "category": "home-decor",
+  "categoryName": "Home Decor",
+  "shortDescription": "Set of 6 multicolor MDF wood Islamic verse wall frames, each 8 x 11 inches, for living room, bedroom or prayer space.",
+  "description": "Set of 6 multicolor MDF wood Islamic verse wall frames, each 8 x 11 inches, for living room, bedroom or prayer space. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1517,
+  "compareAtPrice": 2117,
+  "cogs": 1217,
+  "sku": "SA-071",
+  "images": [
+    "https://static.markaz.app/pakistan/products/3598-275-MZ3598200016DOTZ-783639001-product-1.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v71-std",
+      "name": "Standard",
+      "sku": "SA-071-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Islamic Verse Design Wall Frame",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Set of 6 multicolor MDF wood Islamic verse wall frames, each 8 x 11 inches, for living room, bedroom or prayer space.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-72",
+  "name": "3D Floral Wall Art Set 3 Pcs MDF Brown",
+  "slug": "3d-floral-wall-art-set-3-pcs-mdf-brown",
+  "category": "home-decor",
+  "categoryName": "Home Decor",
+  "shortDescription": "3-piece laser-cut 3D floral MDF wall art in brown finish, each frame 10.5 x 6 inches, total span about 22 inches wide.",
+  "description": "3-piece laser-cut 3D floral MDF wall art in brown finish, each frame 10.5 x 6 inches, total span about 22 inches wide. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1217,
+  "compareAtPrice": 1817,
+  "cogs": 917,
+  "sku": "SA-072",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1261-275-493190-product-1262.jpg",
+    "https://static.markaz.app/pakistan/products/1261-275-493190-product-1266.jpg",
+    "https://static.markaz.app/pakistan/products/1261-275-493190-product-3.jpg",
+    "https://static.markaz.app/pakistan/products/1261-275-493190-product-2.jpg",
+    "https://static.markaz.app/pakistan/products/1261-275-493190-product-4.jpg"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v72-std",
+      "name": "Standard",
+      "sku": "SA-072-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x 3D Floral Wall Art Set 3 Pcs MDF Brown",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "3-piece laser-cut 3D floral MDF wall art in brown finish, each frame 10.5 x 6 inches, total span about 22 inches wide.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-73",
+  "name": "Islamic Wall Art Set of 2 Bismillah Alhamdulillah Wooden Decor",
+  "slug": "islamic-wall-art-set-of-2-bismillah-alhamdulillah-wooden-decor",
+  "category": "home-decor",
+  "categoryName": "Home Decor",
+  "shortDescription": "Set of 2 MDF wooden pieces 'Start With Bismillah' and 'End With Alhamdulillah' in black and yellow, each 12 x 5 inches.",
+  "description": "Set of 2 MDF wooden pieces 'Start With Bismillah' and 'End With Alhamdulillah' in black and yellow, each 12 x 5 inches. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1417,
+  "compareAtPrice": 2017,
+  "cogs": 1117,
+  "sku": "SA-073",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1261-275-675250-product-1.webp",
+    "https://static.markaz.app/pakistan/products/1261-275-675250-product-2.webp",
+    "https://static.markaz.app/pakistan/products/1261-275-675250-product-3.webp",
+    "https://static.markaz.app/pakistan/products/1261-275-675250-product-4.webp",
+    "https://static.markaz.app/pakistan/products/1261-275-675250-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v73-std",
+      "name": "Standard",
+      "sku": "SA-073-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Islamic Wall Art Set of 2 Bismillah Alhamdulillah Wooden Decor",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Set of 2 MDF wooden pieces 'Start With Bismillah' and 'End With Alhamdulillah' in black and yellow, each 12 x 5 inches.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-74",
+  "name": "Set of 6 Motivational Wall Art Frames Modern Design Multicolor",
+  "slug": "set-of-6-motivational-wall-art-frames-modern-design-multicolor",
+  "category": "home-decor",
+  "categoryName": "Home Decor",
+  "shortDescription": "Set of 6 multicolor motivational sticky canvas/photo-tile frames, each 8 x 11 inches, for home or office walls.",
+  "description": "Set of 6 multicolor motivational sticky canvas/photo-tile frames, each 8 x 11 inches, for home or office walls. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1608,
+  "compareAtPrice": 2208,
+  "cogs": 1308,
+  "sku": "SA-074",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1433-275-603560-product-1.jpg",
+    "https://static.markaz.app/pakistan/products/1433-275-603560-product-2.jpg",
+    "https://static.markaz.app/pakistan/products/1433-275-603560-product-3.jpg"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v74-std",
+      "name": "Standard",
+      "sku": "SA-074-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Set of 6 Motivational Wall Art Frames Modern Design Multicolor",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Set of 6 multicolor motivational sticky canvas/photo-tile frames, each 8 x 11 inches, for home or office walls.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-75",
+  "name": "Allah Muhammad Wall Frame Set Wooden Islamic Decor",
+  "slug": "allah-muhammad-wall-frame-set-wooden-islamic-decor",
+  "category": "home-decor",
+  "categoryName": "Home Decor",
+  "shortDescription": "2-piece wooden Allah Muhammad wall frame set with Arabic calligraphy, multicolor, each 8 x 11 inches.",
+  "description": "2-piece wooden Allah Muhammad wall frame set with Arabic calligraphy, multicolor, each 8 x 11 inches. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1088,
+  "compareAtPrice": 1688,
+  "cogs": 788,
+  "sku": "SA-075",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1433-275-595085-product-1.jpeg",
+    "https://static.markaz.app/pakistan/products/1433-275-595085-product-2.jpeg"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v75-std",
+      "name": "Standard",
+      "sku": "SA-075-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Allah Muhammad Wall Frame Set Wooden Islamic Decor",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "2-piece wooden Allah Muhammad wall frame set with Arabic calligraphy, multicolor, each 8 x 11 inches.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-76",
+  "name": "Sabr Shukar Calligraphy Wall Art - 4 Pcs Black MDF Decorative Set",
+  "slug": "sabr-shukar-calligraphy-wall-art-4-pcs-black-mdf-decorative-set",
+  "category": "home-decor",
+  "categoryName": "Home Decor",
+  "shortDescription": "4-piece black MDF Sabr Shukar calligraphy wall art set that adds texture and a trendy look to living rooms and bedrooms.",
+  "description": "4-piece black MDF Sabr Shukar calligraphy wall art set that adds texture and a trendy look to living rooms and bedrooms. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1217,
+  "compareAtPrice": 1817,
+  "cogs": 917,
+  "sku": "SA-076",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1261-275-473573-product-1.jpg",
+    "https://static.markaz.app/pakistan/products/1261-275-473573-product-2.jpg",
+    "https://static.markaz.app/pakistan/products/1261-275-473573-product-3.jpg",
+    "https://static.markaz.app/pakistan/products/1261-275-473573-product-4.jpg",
+    "https://static.markaz.app/pakistan/products/1261-275-473573-product-5.jpg"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v76-std",
+      "name": "Standard",
+      "sku": "SA-076-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Sabr Shukar Calligraphy Wall Art - 4 Pcs Black MDF Decorative Set",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "4-piece black MDF Sabr Shukar calligraphy wall art set that adds texture and a trendy look to living rooms and bedrooms.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-77",
+  "name": "Rectangular Shape Floating Wall Shelves",
+  "slug": "rectangular-shape-floating-wall-shelves",
+  "category": "home-decor",
+  "categoryName": "Home Decor",
+  "shortDescription": "Set of 3 black rectangular floating wall shelves, 4 x 11 inches, for plants, decor pieces and small display items.",
+  "description": "Set of 3 black rectangular floating wall shelves, 4 x 11 inches, for plants, decor pieces and small display items. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1267,
+  "compareAtPrice": 1867,
+  "cogs": 967,
+  "sku": "SA-077",
+  "images": [
+    "https://static.markaz.app/pakistan/products/3598-275-MZ3598200018DOTZ-783642001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/3598-275-MZ3598200018DOTZ-783642001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/3598-275-MZ3598200018DOTZ-783642001-product-3.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v77-std",
+      "name": "Standard",
+      "sku": "SA-077-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Rectangular Shape Floating Wall Shelves",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Set of 3 black rectangular floating wall shelves, 4 x 11 inches, for plants, decor pieces and small display items.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-78",
+  "name": "3D Bless Home Wooden Wall Art Set Black White MDF",
+  "slug": "3d-bless-home-wooden-wall-art-set-black-white-mdf",
+  "category": "home-decor",
+  "categoryName": "Home Decor",
+  "shortDescription": "6-piece black and white MDF 3D wall art spelling 'Bless this HOME and all who enter', overall about 40 x 12 inches.",
+  "description": "6-piece black and white MDF 3D wall art spelling 'Bless this HOME and all who enter', overall about 40 x 12 inches. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1667,
+  "compareAtPrice": 2267,
+  "cogs": 1367,
+  "sku": "SA-078",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1261-275-487153-product-1262.jpg",
+    "https://static.markaz.app/pakistan/products/1261-275-487153-product-2.jpeg",
+    "https://static.markaz.app/pakistan/products/1261-275-487153-product-3.jpeg",
+    "https://static.markaz.app/pakistan/products/1261-275-487153-product-4.jpeg",
+    "https://static.markaz.app/pakistan/products/1261-275-487153-product-5.jpeg"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v78-std",
+      "name": "Standard",
+      "sku": "SA-078-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x 3D Bless Home Wooden Wall Art Set Black White MDF",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "6-piece black and white MDF 3D wall art spelling 'Bless this HOME and all who enter', overall about 40 x 12 inches.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-79",
+  "name": "Rechargeable Wireless LED Light Set With Remote Control",
+  "slug": "rechargeable-wireless-led-light-set-with-remote-control",
+  "category": "lighting",
+  "categoryName": "Lighting",
+  "shortDescription": "3 rechargeable wireless LED puck lights with remote, USB charging and adhesive pads.",
+  "description": "3 rechargeable wireless LED puck lights with remote, USB charging and adhesive pads. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1998,
+  "compareAtPrice": 2598,
+  "cogs": 1698,
+  "sku": "SA-079",
+  "images": [
+    "https://static.markaz.app/pakistan/products/2783-408-MZ2783200028SSMT-product-1.webp",
+    "https://static.markaz.app/pakistan/products/2783-408-MZ2783200028SSMT-product-2.webp",
+    "https://static.markaz.app/pakistan/products/2783-408-MZ2783200028SSMT-product-3.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v79-std",
+      "name": "Standard",
+      "sku": "SA-079-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Rechargeable Wireless LED Light Set With Remote Control",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "3 rechargeable wireless LED puck lights with remote, USB charging and adhesive pads.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-80",
+  "name": "LED Ambient Night Light USB Charging Cable",
+  "slug": "led-ambient-night-light-usb-charging-cable",
+  "category": "lighting",
+  "categoryName": "Lighting",
+  "shortDescription": "USB LED ambient ring night light with soft glow for bedroom and desk.",
+  "description": "USB LED ambient ring night light with soft glow for bedroom and desk. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1097,
+  "compareAtPrice": 1697,
+  "cogs": 797,
+  "sku": "SA-080",
+  "images": [
+    "https://static.markaz.app/pakistan/products/3384-116-MZ3384200067ZFTHBYTU-795554001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/3384-116-MZ3384200067ZFTHBYTU-795554001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/3384-116-MZ3384200067ZFTHBYTU-795554001-product-3.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v80-std",
+      "name": "Standard",
+      "sku": "SA-080-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x LED Ambient Night Light USB Charging Cable",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "USB LED ambient ring night light with soft glow for bedroom and desk.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-81",
+  "name": "Rechargeable Table Lamp",
+  "slug": "rechargeable-table-lamp",
+  "category": "lighting",
+  "categoryName": "Lighting",
+  "shortDescription": "Rechargeable ABS table lamp for bedroom, study and desk use.",
+  "description": "Rechargeable ABS table lamp for bedroom, study and desk use. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 2468,
+  "compareAtPrice": 3068,
+  "cogs": 2168,
+  "sku": "SA-081",
+  "images": [
+    "https://static.markaz.app/pakistan/products/3599-408-MZ3599200019EECESP-783929001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/3599-408-MZ3599200019EECESP-783929001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/3599-408-MZ3599200019EECESP-783929001-product-3.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v81-std",
+      "name": "Standard",
+      "sku": "SA-081-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Rechargeable Table Lamp",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Rechargeable ABS table lamp for bedroom, study and desk use.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-82",
+  "name": "Zoomable Rechargeable LED Torch Light Black Aluminum Waterproof",
+  "slug": "zoomable-rechargeable-led-torch-light-black-aluminum-waterproof",
+  "category": "lighting",
+  "categoryName": "Lighting",
+  "shortDescription": "Zoomable rechargeable LED torch, aluminum body, waterproof design.",
+  "description": "Zoomable rechargeable LED torch, aluminum body, waterproof design. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1328,
+  "compareAtPrice": 1928,
+  "cogs": 1028,
+  "sku": "SA-082",
+  "images": [
+    "https://static.markaz.app/pakistan/products/578-116-447107-product-1.jpg",
+    "https://static.markaz.app/pakistan/products/578-116-447107-product-2.jpg",
+    "https://static.markaz.app/pakistan/products/578-116-447107-product-3.jpg"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v82-std",
+      "name": "Standard",
+      "sku": "SA-082-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Zoomable Rechargeable LED Torch Light Black Aluminum Waterproof",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Zoomable rechargeable LED torch, aluminum body, waterproof design.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-83",
+  "name": "Bluetooth LED Night Light with Remote Control",
+  "slug": "bluetooth-led-night-light-with-remote-control",
+  "category": "lighting",
+  "categoryName": "Lighting",
+  "shortDescription": "Bluetooth LED night light with speaker, remote and 16 color options.",
+  "description": "Bluetooth LED night light with speaker, remote and 16 color options. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1447,
+  "compareAtPrice": 2047,
+  "cogs": 1147,
+  "sku": "SA-083",
+  "images": [
+    "https://static.markaz.app/pakistan/products/674-408-672772-product-1.webp",
+    "https://static.markaz.app/pakistan/products/674-408-672772-product-2.webp",
+    "https://static.markaz.app/pakistan/products/674-408-672772-product-4.webp",
+    "https://static.markaz.app/pakistan/products/674-408-672772-product-5.webp",
+    "https://static.markaz.app/pakistan/products/674-408-672772-product-6.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v83-std",
+      "name": "Standard",
+      "sku": "SA-083-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Bluetooth LED Night Light with Remote Control",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Bluetooth LED night light with speaker, remote and 16 color options.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-84",
+  "name": "Luxury LED Moon Lamp Star Light \u2013 Elegant Decorative Night Lamp for Bedroom, Living Room & Gift Giving",
+  "slug": "luxury-led-moon-lamp-star-light-elegant-decorative-night-lamp-for-bedroom-living",
+  "category": "lighting",
+  "categoryName": "Lighting",
+  "shortDescription": "Star-shaped decorative LED night lamp with golden stand, soft warm/multicolor glow, Type-C charging, 600mAh battery; ABS plastic, 10x10x16cm, for bedroom/living room/gifting.",
+  "description": "Star-shaped decorative LED night lamp with golden stand, soft warm/multicolor glow, Type-C charging, 600mAh battery; ABS plastic, 10x10x16cm, for bedroom/living room/gifting. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1567,
+  "compareAtPrice": 2167,
+  "cogs": 1267,
+  "sku": "SA-084",
+  "images": [
+    "https://static.markaz.app/pakistan/products/2361-116-MZ2361200167ADES-761767001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/2361-116-MZ2361200167ADES-761767001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/2361-116-MZ2361200167ADES-761767001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/2361-116-MZ2361200167ADES-761767001-product-4.webp",
+    "https://static.markaz.app/pakistan/products/2361-116-MZ2361200167ADES-761767001-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v84-std",
+      "name": "Standard",
+      "sku": "SA-084-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Luxury LED Moon Lamp Star Light \u2013 Elegant Decorative Night Lamp for Bedroom, Living Room & Gift Giving",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Star-shaped decorative LED night lamp with golden stand, soft warm/multicolor glow, Type-C charging, 600mAh battery; ABS plastic, 10x10x16cm, for bedroom/living room/gifting.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-85",
+  "name": "Moon & Planet Projector \u2013 USB LED Night Lamp",
+  "slug": "moon-planet-projector-usb-led-night-lamp",
+  "category": "lighting",
+  "categoryName": "Lighting",
+  "shortDescription": "USB LED night lamp/projector in black ABS plastic; package includes 1 night lamp, listed length 11 inches.",
+  "description": "USB LED night lamp/projector in black ABS plastic; package includes 1 night lamp, listed length 11 inches. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1728,
+  "compareAtPrice": 2328,
+  "cogs": 1428,
+  "sku": "SA-085",
+  "images": [
+    "https://static.markaz.app/pakistan/products/3428-408-MZ3428200044AAWE-774955001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/3428-408-MZ3428200044AAWE-774955001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/3428-408-MZ3428200044AAWE-774955001-product-4.webp",
+    "https://static.markaz.app/pakistan/products/3428-408-MZ3428200044AAWE-774955001-product-5.webp",
+    "https://static.markaz.app/pakistan/products/3428-408-MZ3428200044AAWE-774955001-product-6.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v85-std",
+      "name": "Standard",
+      "sku": "SA-085-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Moon & Planet Projector \u2013 USB LED Night Lamp",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "USB LED night lamp/projector in black ABS plastic; package includes 1 night lamp, listed length 11 inches.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-86",
+  "name": "Rechargeable LED Night Light",
+  "slug": "rechargeable-led-night-light",
+  "category": "lighting",
+  "categoryName": "Lighting",
+  "shortDescription": "Rechargeable multicolor LED night light in plastic; package includes 1 LED night light. Page showed only 4 left at verification.",
+  "description": "Rechargeable multicolor LED night light in plastic; package includes 1 LED night light. Page showed only 4 left at verification. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1567,
+  "compareAtPrice": 2167,
+  "cogs": 1267,
+  "sku": "SA-086",
+  "images": [
+    "https://static.markaz.app/pakistan/products/3501-408-MZ3501200072SIES-782452001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/3501-408-MZ3501200072SIES-782452001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/3501-408-MZ3501200072SIES-782452001-product-3.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v86-std",
+      "name": "Standard",
+      "sku": "SA-086-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Rechargeable LED Night Light",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Rechargeable multicolor LED night light in plastic; package includes 1 LED night light. Page showed only 4 left at verification.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-87",
+  "name": "USB Rechargeable Desk Lamp with LCD Calendar & Eye Protection",
+  "slug": "usb-rechargeable-desk-lamp-with-lcd-calendar-eye-protection",
+  "category": "lighting",
+  "categoryName": "Lighting",
+  "shortDescription": "Foldable USB-rechargeable desk lamp with built-in LCD calendar and eye-protection LED lighting for study/work; compact white design.",
+  "description": "Foldable USB-rechargeable desk lamp with built-in LCD calendar and eye-protection LED lighting for study/work; compact white design. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 2435,
+  "compareAtPrice": 3035,
+  "cogs": 2135,
+  "sku": "SA-087",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1257-116-656974-product-1.webp",
+    "https://static.markaz.app/pakistan/products/1257-116-656974-product-2.webp",
+    "https://static.markaz.app/pakistan/products/1257-116-656974-product-3.webp",
+    "https://static.markaz.app/pakistan/products/1257-116-656974-product-4.webp",
+    "https://static.markaz.app/pakistan/products/1257-116-656974-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v87-std",
+      "name": "Standard",
+      "sku": "SA-087-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x USB Rechargeable Desk Lamp with LCD Calendar & Eye Protection",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Foldable USB-rechargeable desk lamp with built-in LCD calendar and eye-protection LED lighting for study/work; compact white design.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-88",
+  "name": "100 LED Solar Motion Sensor Wall Light",
+  "slug": "100-led-solar-motion-sensor-wall-light",
+  "category": "lighting",
+  "categoryName": "Lighting",
+  "shortDescription": "Black ABS solar wall light with motion sensor and 100 LEDs; package includes 1 solar sensor lamp for outdoor/wall use.",
+  "description": "Black ABS solar wall light with motion sensor and 100 LEDs; package includes 1 solar sensor lamp for outdoor/wall use. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1618,
+  "compareAtPrice": 2218,
+  "cogs": 1318,
+  "sku": "SA-088",
+  "images": [
+    "https://static.markaz.app/pakistan/products/163-116-MZ16300000139WRSR-787100001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/163-116-MZ16300000139WRSR-787100001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/163-116-MZ16300000139WRSR-787100001-product-4.webp",
+    "https://static.markaz.app/pakistan/products/163-116-MZ16300000139WRSR-787100001-product-5.webp",
+    "https://static.markaz.app/pakistan/products/163-116-MZ16300000139WRSR-787100001-product-6.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v88-std",
+      "name": "Standard",
+      "sku": "SA-088-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x 100 LED Solar Motion Sensor Wall Light",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Black ABS solar wall light with motion sensor and 100 LEDs; package includes 1 solar sensor lamp for outdoor/wall use.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-89",
+  "name": "Solar Motion Sensor Street Light",
+  "slug": "solar-motion-sensor-street-light",
+  "category": "lighting",
+  "categoryName": "Lighting",
+  "shortDescription": "Black ABS solar street/wall light with motion sensor; package includes 1 solar sensor lamp.",
+  "description": "Black ABS solar street/wall light with motion sensor; package includes 1 solar sensor lamp. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 2088,
+  "compareAtPrice": 2688,
+  "cogs": 1788,
+  "sku": "SA-089",
+  "images": [
+    "https://static.markaz.app/pakistan/products/163-116-MZ16300000135WRSR-774929001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/163-116-MZ16300000135WRSR-774929001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/163-116-MZ16300000135WRSR-774929001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/163-116-MZ16300000135WRSR-774929001-product-5.webp",
+    "https://static.markaz.app/pakistan/products/163-116-MZ16300000135WRSR-774929001-product-6.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v89-std",
+      "name": "Standard",
+      "sku": "SA-089-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Solar Motion Sensor Street Light",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Black ABS solar street/wall light with motion sensor; package includes 1 solar sensor lamp.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-90",
+  "name": "Hurry Bolt Solar Lamp 25W Bright White Light",
+  "slug": "hurry-bolt-solar-lamp-25w-bright-white-light",
+  "category": "lighting",
+  "categoryName": "Lighting",
+  "shortDescription": "25W rechargeable solar emergency lamp in black ABS plastic with bright white light; package includes 1 emergency light.",
+  "description": "25W rechargeable solar emergency lamp in black ABS plastic with bright white light; package includes 1 emergency light. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 2367,
+  "compareAtPrice": 2967,
+  "cogs": 2067,
+  "sku": "SA-090",
+  "images": [
+    "https://static.markaz.app/pakistan/products/163-116-MZ16300000136WRSR-775205001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/163-116-MZ16300000136WRSR-775205001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/163-116-MZ16300000136WRSR-775205001-product-4.webp",
+    "https://static.markaz.app/pakistan/products/163-116-MZ16300000136WRSR-775205001-product-5.webp",
+    "https://static.markaz.app/pakistan/products/163-116-MZ16300000136WRSR-775205001-product-6.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v90-std",
+      "name": "Standard",
+      "sku": "SA-090-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Hurry Bolt Solar Lamp 25W Bright White Light",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "25W rechargeable solar emergency lamp in black ABS plastic with bright white light; package includes 1 emergency light.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-91",
+  "name": "Rechargeable Emergency Light",
+  "slug": "rechargeable-emergency-light",
+  "category": "lighting",
+  "categoryName": "Lighting",
+  "shortDescription": "Rechargeable Type-C emergency LED search light, 400mAh battery.",
+  "description": "Rechargeable Type-C emergency LED search light, 400mAh battery. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1368,
+  "compareAtPrice": 1968,
+  "cogs": 1068,
+  "sku": "SA-091",
+  "images": [
+    "https://static.markaz.app/pakistan/products/4002-116-MZ4002200002AT-788745001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/4002-116-MZ4002200002AT-788745001-product-2.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v91-std",
+      "name": "Standard",
+      "sku": "SA-091-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Rechargeable Emergency Light",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Rechargeable Type-C emergency LED search light, 400mAh battery.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-92",
+  "name": "Black Mesh Desk Organizer with 4 Compartments",
+  "slug": "black-mesh-desk-organizer-with-4-compartments",
+  "category": "office-gadgets",
+  "categoryName": "Office Gadgets",
+  "shortDescription": "Black mesh metal desk organizer with 4 compartments for pens and stationery.",
+  "description": "Black mesh metal desk organizer with 4 compartments for pens and stationery. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1297,
+  "compareAtPrice": 1897,
+  "cogs": 997,
+  "sku": "SA-092",
+  "images": [
+    "https://static.markaz.app/pakistan/products/558-398-705532-product-1.webp",
+    "https://static.markaz.app/pakistan/products/558-398-705532-product-2.webp",
+    "https://static.markaz.app/pakistan/products/558-398-705532-product-3.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v92-std",
+      "name": "Standard",
+      "sku": "SA-092-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Black Mesh Desk Organizer with 4 Compartments",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Black mesh metal desk organizer with 4 compartments for pens and stationery.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-93",
+  "name": "Stylish Multi-Drawer Desk Organizer Black Transparent",
+  "slug": "stylish-multi-drawer-desk-organizer-black-transparent",
+  "category": "office-gadgets",
+  "categoryName": "Office Gadgets",
+  "shortDescription": "Multi-drawer desk organizer with transparent drawers for office stationery.",
+  "description": "Multi-drawer desk organizer with transparent drawers for office stationery. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1184,
+  "compareAtPrice": 1784,
+  "cogs": 884,
+  "sku": "SA-093",
+  "images": [
+    "https://static.markaz.app/pakistan/products/558-397-456794-product-1.webp",
+    "https://static.markaz.app/pakistan/products/558-397-456794-product-2.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v93-std",
+      "name": "Standard",
+      "sku": "SA-093-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Stylish Multi-Drawer Desk Organizer Black Transparent",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Multi-drawer desk organizer with transparent drawers for office stationery.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-94",
+  "name": "Golden Freestanding Book Organizer for Home Office",
+  "slug": "golden-freestanding-book-organizer-for-home-office",
+  "category": "office-gadgets",
+  "categoryName": "Office Gadgets",
+  "shortDescription": "Golden iron freestanding book and document organizer for desk or shelf.",
+  "description": "Golden iron freestanding book and document organizer for desk or shelf. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 2267,
+  "compareAtPrice": 2867,
+  "cogs": 1967,
+  "sku": "SA-094",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1445-377-635960-product-1.webp",
+    "https://static.markaz.app/pakistan/products/1445-377-635960-product-2.webp",
+    "https://static.markaz.app/pakistan/products/1445-377-635960-product-3.webp",
+    "https://static.markaz.app/pakistan/products/1445-377-635960-product-4.webp",
+    "https://static.markaz.app/pakistan/products/1445-377-635960-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v94-std",
+      "name": "Standard",
+      "sku": "SA-094-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Golden Freestanding Book Organizer for Home Office",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Golden iron freestanding book and document organizer for desk or shelf.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-95",
+  "name": "Adjustable Laptop Desk Holder Portable Foldable Stand",
+  "slug": "adjustable-laptop-desk-holder-portable-foldable-stand",
+  "category": "office-gadgets",
+  "categoryName": "Office Gadgets",
+  "shortDescription": "Adjustable portable foldable aluminium laptop stand for desk use.",
+  "description": "Adjustable portable foldable aluminium laptop stand for desk use. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 2068,
+  "compareAtPrice": 2668,
+  "cogs": 1768,
+  "sku": "SA-095",
+  "images": [
+    "https://static.markaz.app/pakistan/products/3247-105-MZ3247200775MEASWD-766552001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/3247-105-MZ3247200775MEASWD-766552001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/3247-105-MZ3247200775MEASWD-766552001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/3247-105-MZ3247200775MEASWD-766552001-product-4.webp",
+    "https://static.markaz.app/pakistan/products/3247-105-MZ3247200775MEASWD-766552001-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v95-std",
+      "name": "Standard",
+      "sku": "SA-095-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Adjustable Laptop Desk Holder Portable Foldable Stand",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Adjustable portable foldable aluminium laptop stand for desk use.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-96",
+  "name": "Portable Mini Printer",
+  "slug": "portable-mini-printer",
+  "category": "office-gadgets",
+  "categoryName": "Office Gadgets",
+  "shortDescription": "Compact ABS plastic portable mini printer, 1 piece, for quick notes, labels and small prints at home or office.",
+  "description": "Compact ABS plastic portable mini printer, 1 piece, for quick notes, labels and small prints at home or office. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 3301,
+  "compareAtPrice": 3901,
+  "cogs": 3001,
+  "sku": "SA-096",
+  "images": [
+    "https://static.markaz.app/pakistan/products/3147-397-MZ3147200058DAZZIN-782380001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/3147-397-MZ3147200058DAZZIN-782380001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/3147-397-MZ3147200058DAZZIN-782380001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/3147-397-MZ3147200058DAZZIN-782380001-product-4.webp",
+    "https://static.markaz.app/pakistan/products/3147-397-MZ3147200058DAZZIN-782380001-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v96-std",
+      "name": "Standard",
+      "sku": "SA-096-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Portable Mini Printer",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Compact ABS plastic portable mini printer, 1 piece, for quick notes, labels and small prints at home or office.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-97",
+  "name": "Large Whiteboard Sticker for Kids Rooms & Offices",
+  "slug": "large-whiteboard-sticker-for-kids-rooms-offices",
+  "category": "office-gadgets",
+  "categoryName": "Office Gadgets",
+  "shortDescription": "Large adhesive whiteboard sticker for office planning, teaching and notes; smooth wipe-clean surface, includes free 5 chalks per listing.",
+  "description": "Large adhesive whiteboard sticker for office planning, teaching and notes; smooth wipe-clean surface, includes free 5 chalks per listing. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1267,
+  "compareAtPrice": 1867,
+  "cogs": 967,
+  "sku": "SA-097",
+  "images": [
+    "https://static.markaz.app/pakistan/products/558-185-371542-product-1.jpg",
+    "https://static.markaz.app/pakistan/products/558-185-371542-product-2.jpg"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v97-std",
+      "name": "Standard",
+      "sku": "SA-097-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Large Whiteboard Sticker for Kids Rooms & Offices",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Large adhesive whiteboard sticker for office planning, teaching and notes; smooth wipe-clean surface, includes free 5 chalks per listing.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-98",
+  "name": "Black Metal Pen Holder Pack of 2 for Office & School",
+  "slug": "black-metal-pen-holder-pack-of-2-for-office-school",
+  "category": "office-gadgets",
+  "categoryName": "Office Gadgets",
+  "shortDescription": "Pack of 2 round black metal mesh pen holders for pens, pencils, rulers and scissors; compact desk-saving design.",
+  "description": "Pack of 2 round black metal mesh pen holders for pens, pencils, rulers and scissors; compact desk-saving design. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 967,
+  "compareAtPrice": 1567,
+  "cogs": 667,
+  "sku": "SA-098",
+  "images": [
+    "https://static.markaz.app/pakistan/products/558-398-705534-product-1.webp",
+    "https://static.markaz.app/pakistan/products/558-398-705534-product-2.webp",
+    "https://static.markaz.app/pakistan/products/558-398-705534-product-3.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v98-std",
+      "name": "Standard",
+      "sku": "SA-098-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Black Metal Pen Holder Pack of 2 for Office & School",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Pack of 2 round black metal mesh pen holders for pens, pencils, rulers and scissors; compact desk-saving design.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-99",
+  "name": "Ruinzon RZ.817 Large Display Electronic Calculator \u2013 Colorful Keys, Easy Check & Auto Replay Function, Portable Calculator for School, Office, Home & Business",
+  "slug": "ruinzon-rz-817-large-display-electronic-calculator-colorful-keys-easy-check-auto",
+  "category": "office-gadgets",
+  "categoryName": "Office Gadgets",
+  "shortDescription": "12-digit portable calculator with large display, colorful easy-press keys, check/correct and auto replay functions, with slide-on hard case.",
+  "description": "12-digit portable calculator with large display, colorful easy-press keys, check/correct and auto replay functions, with slide-on hard case. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 2367,
+  "compareAtPrice": 2967,
+  "cogs": 2067,
+  "sku": "SA-099",
+  "images": [
+    "https://static.markaz.app/pakistan/products/2361-397-MZ2361200164ADES-761755001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/2361-397-MZ2361200164ADES-761755001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/2361-397-MZ2361200164ADES-761755001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/2361-397-MZ2361200164ADES-761755001-product-4.webp",
+    "https://static.markaz.app/pakistan/products/2361-397-MZ2361200164ADES-761755001-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v99-std",
+      "name": "Standard",
+      "sku": "SA-099-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Ruinzon RZ.817 Large Display Electronic Calculator \u2013 Colorful Keys, Easy Check & Auto Replay Function, Portable Calculator for School, Office, Home & Business",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "12-digit portable calculator with large display, colorful easy-press keys, check/correct and auto replay functions, with slide-on hard case.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-100",
+  "name": "360 Rotating Desktop Mobile Holder & Tablet Stand ZM-0113H",
+  "slug": "360-rotating-desktop-mobile-holder-tablet-stand-zm-0113h",
+  "category": "office-gadgets",
+  "categoryName": "Office Gadgets",
+  "shortDescription": "Black metal 360-degree rotating desktop holder for mobile phones and tablets; compact stand for office desk, calls and video viewing.",
+  "description": "Black metal 360-degree rotating desktop holder for mobile phones and tablets; compact stand for office desk, calls and video viewing. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1488,
+  "compareAtPrice": 2088,
+  "cogs": 1188,
+  "sku": "SA-100",
+  "images": [
+    "https://static.markaz.app/pakistan/products/3497-46-MZ3497200923FLCEAS-777920001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/3497-46-MZ3497200923FLCEAS-777920001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/3497-46-MZ3497200923FLCEAS-777920001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/3497-46-MZ3497200923FLCEAS-777920001-product-4.webp",
+    "https://static.markaz.app/pakistan/products/3497-46-MZ3497200923FLCEAS-777920001-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v100-std",
+      "name": "Standard",
+      "sku": "SA-100-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x 360 Rotating Desktop Mobile Holder & Tablet Stand ZM-0113H",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Black metal 360-degree rotating desktop holder for mobile phones and tablets; compact stand for office desk, calls and video viewing.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-101",
+  "name": "Compact And Easy To Use Laptop Table",
+  "slug": "compact-and-easy-to-use-laptop-table",
+  "category": "office-gadgets",
+  "categoryName": "Office Gadgets",
+  "shortDescription": "Compact wooden laptop table for working, studying or reading from bed, sofa or desk; 1 piece, easy to use and move.",
+  "description": "Compact wooden laptop table for working, studying or reading from bed, sofa or desk; 1 piece, easy to use and move. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 3428,
+  "compareAtPrice": 4028,
+  "cogs": 3128,
+  "sku": "SA-101",
+  "images": [
+    "https://static.markaz.app/pakistan/products/3148-46-MZ3148200015PMHEAY-762098001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/3148-46-MZ3148200015PMHEAY-762098001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/3148-46-MZ3148200015PMHEAY-762098001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/3148-46-MZ3148200015PMHEAY-762098001-product-4.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v101-std",
+      "name": "Standard",
+      "sku": "SA-101-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Compact And Easy To Use Laptop Table",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Compact wooden laptop table for working, studying or reading from bed, sofa or desk; 1 piece, easy to use and move.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-102",
+  "name": "A5 Leather Diary with Buckle Closure",
+  "slug": "a5-leather-diary-with-buckle-closure",
+  "category": "office-gadgets",
+  "categoryName": "Office Gadgets",
+  "shortDescription": "A5 imitation-leather diary/notebook with thickened buckle closure for office notes, planning, meetings and daily journaling.",
+  "description": "A5 imitation-leather diary/notebook with thickened buckle closure for office notes, planning, meetings and daily journaling. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 2295,
+  "compareAtPrice": 2895,
+  "cogs": 1995,
+  "sku": "SA-102",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1257-397-637608-product-1.webp",
+    "https://static.markaz.app/pakistan/products/1257-397-637608-product-2.webp",
+    "https://static.markaz.app/pakistan/products/1257-397-637608-product-3.webp",
+    "https://static.markaz.app/pakistan/products/1257-397-637608-product-4.webp",
+    "https://static.markaz.app/pakistan/products/1257-397-637608-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v102-std",
+      "name": "Standard",
+      "sku": "SA-102-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x A5 Leather Diary with Buckle Closure",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "A5 imitation-leather diary/notebook with thickened buckle closure for office notes, planning, meetings and daily journaling.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-103",
+  "name": "Rechargeable Green Laser Pointer for Office School Use",
+  "slug": "rechargeable-green-laser-pointer-for-office-school-use",
+  "category": "office-gadgets",
+  "categoryName": "Office Gadgets",
+  "shortDescription": "Rechargeable green laser pointer in black ABS body for presentations, teaching and office meetings; includes charger and lock key.",
+  "description": "Rechargeable green laser pointer in black ABS body for presentations, teaching and office meetings; includes charger and lock key. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 1768,
+  "compareAtPrice": 2368,
+  "cogs": 1468,
+  "sku": "SA-103",
+  "images": [
+    "https://static.markaz.app/pakistan/products/578-397-515791-product-1.jpg",
+    "https://static.markaz.app/pakistan/products/578-397-515791-product-2.jpg",
+    "https://static.markaz.app/pakistan/products/578-397-515791-product-3.jpg",
+    "https://static.markaz.app/pakistan/products/578-397-515791-product-4.jpg",
+    "https://static.markaz.app/pakistan/products/578-397-515791-product-5.jpg"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v103-std",
+      "name": "Standard",
+      "sku": "SA-103-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Rechargeable Green Laser Pointer for Office School Use",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Rechargeable green laser pointer in black ABS body for presentations, teaching and office meetings; includes charger and lock key.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-104",
+  "name": "2 in 1 Pastel Calculator with LCD Digital Writing Tablet",
+  "slug": "2-in-1-pastel-calculator-with-lcd-digital-writing-tablet",
+  "category": "office-gadgets",
+  "categoryName": "Office Gadgets",
+  "shortDescription": "2-in-1 calculator with LCD digital writing tablet for office, school and notes.",
+  "description": "2-in-1 calculator with LCD digital writing tablet for office, school and notes. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+  "price": 2758,
+  "compareAtPrice": 3358,
+  "cogs": 2458,
+  "sku": "SA-104",
+  "images": [
+    "https://static.markaz.app/pakistan/products/4297-397-MZ4297200005ANHB-791182001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/4297-397-MZ4297200005ANHB-791182001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/4297-397-MZ4297200005ANHB-791182001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/4297-397-MZ4297200005ANHB-791182001-product-4.webp",
+    "https://static.markaz.app/pakistan/products/4297-397-MZ4297200005ANHB-791182001-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v104-std",
+      "name": "Standard",
+      "sku": "SA-104-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x 2 in 1 Pastel Calculator with LCD Digital Writing Tablet",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "2-in-1 calculator with LCD digital writing tablet for office, school and notes.",
+    "Cash on Delivery all over Pakistan",
+    "Free delivery",
     "7-day easy return"
   ],
   "createdAt": "2026-12-25T00:00:00Z",
