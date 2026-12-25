@@ -2903,8 +2903,6 @@ export const INITIAL_PRODUCTS: Product[] = [
   "cogs": 1267,
   "sku": "SA-058",
   "images": [
-    "https://static.markaz.app/pakistan/products/1472-121-596219-product-1.webp",
-    "https://static.markaz.app/pakistan/products/1472-121-596219-product-2.webp",
     "https://static.markaz.app/pakistan/products/1472-121-596219-product-3.webp",
     "https://static.markaz.app/pakistan/products/1472-121-596219-product-4.webp",
     "https://static.markaz.app/pakistan/products/1472-121-596219-product-5.webp"
