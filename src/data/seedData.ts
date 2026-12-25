@@ -18,7 +18,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Kitchen Gadgets',
     description: 'Smart appliances, choppers, slicers, and food prep essentials.',
     image: '/images/product_garlic_chopper_1793262566927.jpg',
-    productCount: 8,
+    productCount: 13,
     displayOrder: 1,
     isPublished: true,
     iconName: 'UtensilsCrossed'
@@ -40,7 +40,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Smart Home',
     description: 'Motion sensors, wireless touch controls, and automated problem solvers.',
     image: '/images/product_motion_sensor_light_1793262566362.jpg',
-    productCount: 8,
+    productCount: 13,
     displayOrder: 3,
     isPublished: true,
     iconName: 'Cpu'
@@ -51,7 +51,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Storage & Organizers',
     description: 'Space-saving racks, spice turntables, and pantry tidying solutions.',
     image: '/images/banner_kitchen_gadgets_1793262565087.jpg',
-    productCount: 8,
+    productCount: 13,
     displayOrder: 4,
     isPublished: true,
     iconName: 'Layers'
@@ -62,7 +62,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Appliances',
     description: 'Compact electric choppers, milk frothers, and handheld sealing tools.',
     image: '/images/product_handheld_sealer_1793262585505.jpg',
-    productCount: 8,
+    productCount: 13,
     displayOrder: 5,
     isPublished: true,
     iconName: 'Zap'
@@ -84,7 +84,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Bathroom',
     description: 'Water-saving shower heads, toothpaste dispensers, and silicone mats.',
     image: '/images/banner_home_decor_1793262567058.jpg',
-    productCount: 8,
+    productCount: 13,
     displayOrder: 7,
     isPublished: true,
     iconName: 'Droplet'
@@ -106,7 +106,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Deals',
     description: 'Super value bundles and clearance discounts on trending gadgets.',
     image: '/images/hero_smart_kitchen_1793262564487.jpg',
-    productCount: 40,
+    productCount: 65,
     displayOrder: 9,
     isPublished: true,
     iconName: 'Tag'
@@ -2062,6 +2062,1222 @@ export const INITIAL_PRODUCTS: Product[] = [
   ],
   "createdAt": "2026-12-24T00:00:00Z",
   "updatedAt": "2026-12-24T00:00:00Z"
+},
+{
+  "id": "prod-41",
+  "name": "Collapsible Samosa Maker ABS Plastic",
+  "slug": "collapsible-samosa-maker-abs-plastic",
+  "category": "kitchen-gadgets",
+  "categoryName": "Kitchen Gadgets",
+  "shortDescription": "Collapsible mold for making samosas and pastries at home.",
+  "description": "Collapsible mold for making samosas and pastries at home. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1099,
+  "compareAtPrice": 1799,
+  "cogs": 767,
+  "sku": "SA-041",
+  "images": [
+    "https://static.markaz.app/pakistan/products/2134-47-706168-product-1.webp",
+    "https://static.markaz.app/pakistan/products/2134-47-706168-product-2.webp",
+    "https://static.markaz.app/pakistan/products/2134-47-706168-product-3.webp",
+    "https://static.markaz.app/pakistan/products/2134-47-706168-product-4.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v41-std",
+      "name": "Standard",
+      "sku": "SA-041-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Collapsible Samosa Maker ABS Plastic",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Collapsible mold for making samosas and pastries at home",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-42",
+  "name": "3-in-1 Knife Sharpener Stainless Steel",
+  "slug": "3-in-1-knife-sharpener-stainless-steel",
+  "category": "kitchen-gadgets",
+  "categoryName": "Kitchen Gadgets",
+  "shortDescription": "3-stage sharpener for dull kitchen knives.",
+  "description": "3-stage sharpener for dull kitchen knives. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1049,
+  "compareAtPrice": 1699,
+  "cogs": 715,
+  "sku": "SA-042",
+  "images": [
+    "https://static.markaz.app/pakistan/products/594-47-384736-product-595.jpg",
+    "https://static.markaz.app/pakistan/products/594-47-384736-product-3.jpg",
+    "https://static.markaz.app/pakistan/products/594-47-384736-product-4.jpg",
+    "https://static.markaz.app/pakistan/products/594-47-384736-product-5.jpg",
+    "https://static.markaz.app/pakistan/products/594-47-384736-product-6.jpg"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v42-std",
+      "name": "Standard",
+      "sku": "SA-042-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x 3-in-1 Knife Sharpener Stainless Steel",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "3-stage sharpener for dull kitchen knives",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-43",
+  "name": "Stainless Steel Lemon Squeezer for Fresh Juice",
+  "slug": "stainless-steel-lemon-squeezer-for-fresh-juice",
+  "category": "kitchen-gadgets",
+  "categoryName": "Kitchen Gadgets",
+  "shortDescription": "Hand press for fresh lemon and lime juice.",
+  "description": "Hand press for fresh lemon and lime juice. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1099,
+  "compareAtPrice": 1799,
+  "cogs": 758,
+  "sku": "SA-043",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1629-47-621868-product-1.webp",
+    "https://static.markaz.app/pakistan/products/1629-47-621868-product-2.webp",
+    "https://static.markaz.app/pakistan/products/1629-47-621868-product-3.webp",
+    "https://static.markaz.app/pakistan/products/1629-47-621868-product-4.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v43-std",
+      "name": "Standard",
+      "sku": "SA-043-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Stainless Steel Lemon Squeezer for Fresh Juice",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Hand press for fresh lemon and lime juice",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-44",
+  "name": "Large Size Silicon Roti Mat Pastry Fondant Dough Rolling Mat",
+  "slug": "large-size-silicon-roti-mat-pastry-fondant-dough-rolling-mat",
+  "category": "kitchen-gadgets",
+  "categoryName": "Kitchen Gadgets",
+  "shortDescription": "Non-stick silicone mat for rolling roti and dough.",
+  "description": "Non-stick silicone mat for rolling roti and dough. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1099,
+  "compareAtPrice": 1799,
+  "cogs": 787,
+  "sku": "SA-044",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1787-380-731358-product-1.webp",
+    "https://static.markaz.app/pakistan/products/1787-380-731358-product-2.webp",
+    "https://static.markaz.app/pakistan/products/1787-380-731358-product-3.webp",
+    "https://static.markaz.app/pakistan/products/1787-380-731358-product-4.webp",
+    "https://static.markaz.app/pakistan/products/1787-380-731358-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v44-std",
+      "name": "Standard",
+      "sku": "SA-044-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Large Size Silicon Roti Mat Pastry Fondant Dough Rolling Mat",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Non-stick silicone mat for rolling roti and dough",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-45",
+  "name": "Kitchen Sink Splash Guard Self Adhesive Water Stopper Strip",
+  "slug": "kitchen-sink-splash-guard-self-adhesive-water-stopper-strip",
+  "category": "kitchen-gadgets",
+  "categoryName": "Kitchen Gadgets",
+  "shortDescription": "Self-adhesive strip to stop sink water splashing.",
+  "description": "Self-adhesive strip to stop sink water splashing. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1049,
+  "compareAtPrice": 1699,
+  "cogs": 738,
+  "sku": "SA-045",
+  "images": [
+    "https://static.markaz.app/pakistan/products/2885-47-748252-product-1.webp",
+    "https://static.markaz.app/pakistan/products/2885-47-748252-product-2.webp",
+    "https://static.markaz.app/pakistan/products/2885-47-748252-product-3.webp",
+    "https://static.markaz.app/pakistan/products/2885-47-748252-product-4.webp",
+    "https://static.markaz.app/pakistan/products/2885-47-748252-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v45-std",
+      "name": "Standard",
+      "sku": "SA-045-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Kitchen Sink Splash Guard Self Adhesive Water Stopper Strip",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Self-adhesive strip to stop sink water splashing",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-46",
+  "name": "Planet Moon Projector Lamp Night Light Room Decor USB",
+  "slug": "planet-moon-projector-lamp-night-light-room-decor-usb",
+  "category": "smart-home",
+  "categoryName": "Smart Home",
+  "shortDescription": "USB planet and moon projector night lamp for room decor.",
+  "description": "USB planet and moon projector night lamp for room decor. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1499,
+  "compareAtPrice": 2399,
+  "cogs": 1197,
+  "sku": "SA-046",
+  "images": [
+    "https://static.markaz.app/pakistan/products/3872-121-MZ3872200093HLMN-794395001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/3872-121-MZ3872200093HLMN-794395001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/3872-121-MZ3872200093HLMN-794395001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/3872-121-MZ3872200093HLMN-794395001-product-4.webp",
+    "https://static.markaz.app/pakistan/products/3872-121-MZ3872200093HLMN-794395001-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v46-std",
+      "name": "Standard",
+      "sku": "SA-046-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Planet Moon Projector Lamp Night Light Room Decor USB",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "USB planet and moon projector night lamp for room decor",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-47",
+  "name": "Intelligent Wireless Doorbell Remote Control",
+  "slug": "intelligent-wireless-doorbell-remote-control",
+  "category": "smart-home",
+  "categoryName": "Smart Home",
+  "shortDescription": "Wireless remote doorbell for home entrance.",
+  "description": "Wireless remote doorbell for home entrance. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1599,
+  "compareAtPrice": 2599,
+  "cogs": 1267,
+  "sku": "SA-047",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1773-105-708370-product-1.webp",
+    "https://static.markaz.app/pakistan/products/1773-105-708370-product-2.webp",
+    "https://static.markaz.app/pakistan/products/1773-105-708370-product-3.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v47-std",
+      "name": "Standard",
+      "sku": "SA-047-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Intelligent Wireless Doorbell Remote Control",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Wireless remote doorbell for home entrance",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-48",
+  "name": "Weather Forecast Alarm Clock with LED Display and Backlight",
+  "slug": "weather-forecast-alarm-clock-with-led-display-and-backlight",
+  "category": "smart-home",
+  "categoryName": "Smart Home",
+  "shortDescription": "LED alarm clock with weather and temperature display.",
+  "description": "LED alarm clock with weather and temperature display. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1999,
+  "compareAtPrice": 3199,
+  "cogs": 1650,
+  "sku": "SA-048",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1257-119-654643-product-1.webp",
+    "https://static.markaz.app/pakistan/products/1257-119-654643-product-2.webp",
+    "https://static.markaz.app/pakistan/products/1257-119-654643-product-3.webp",
+    "https://static.markaz.app/pakistan/products/1257-119-654643-product-4.webp",
+    "https://static.markaz.app/pakistan/products/1257-119-654643-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v48-std",
+      "name": "Standard",
+      "sku": "SA-048-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Weather Forecast Alarm Clock with LED Display and Backlight",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "LED alarm clock with weather and temperature display",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-49",
+  "name": "Cute Bunny Silicone Night Lamp Rechargeable Multi Color",
+  "slug": "cute-bunny-silicone-night-lamp-rechargeable-multi-color",
+  "category": "smart-home",
+  "categoryName": "Smart Home",
+  "shortDescription": "Rechargeable multi-color bunny silicone night lamp.",
+  "description": "Rechargeable multi-color bunny silicone night lamp. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1999,
+  "compareAtPrice": 3199,
+  "cogs": 1668,
+  "sku": "SA-049",
+  "images": [
+    "https://static.markaz.app/pakistan/products/2203-408-MZ2203200028BYERPS-770260001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/2203-408-MZ2203200028BYERPS-770260001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/2203-408-MZ2203200028BYERPS-770260001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/2203-408-MZ2203200028BYERPS-770260001-product-4.webp",
+    "https://static.markaz.app/pakistan/products/2203-408-MZ2203200028BYERPS-770260001-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v49-std",
+      "name": "Standard",
+      "sku": "SA-049-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Cute Bunny Silicone Night Lamp Rechargeable Multi Color",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Rechargeable multi-color bunny silicone night lamp",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-50",
+  "name": "USB Electric Mosquito Killer Lamp White Portable",
+  "slug": "usb-electric-mosquito-killer-lamp-white-portable",
+  "category": "smart-home",
+  "categoryName": "Smart Home",
+  "shortDescription": "USB electric mosquito killer lamp for home.",
+  "description": "USB electric mosquito killer lamp for home. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1599,
+  "compareAtPrice": 2599,
+  "cogs": 1290,
+  "sku": "SA-050",
+  "images": [
+    "https://static.markaz.app/pakistan/products/594-121-373264-product-1.jpg",
+    "https://static.markaz.app/pakistan/products/594-121-373264-product-2.jpg",
+    "https://static.markaz.app/pakistan/products/594-121-373264-product-3.jpg",
+    "https://static.markaz.app/pakistan/products/594-121-373264-product-4.jpg",
+    "https://static.markaz.app/pakistan/products/594-121-373264-product-5.jpg"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v50-std",
+      "name": "Standard",
+      "sku": "SA-050-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x USB Electric Mosquito Killer Lamp White Portable",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "USB electric mosquito killer lamp for home",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-51",
+  "name": "24-Pocket Socks Organizer Box Oxford Fabric",
+  "slug": "24-pocket-socks-organizer-box-oxford-fabric",
+  "category": "storage-organizers",
+  "categoryName": "Storage & Organizers",
+  "shortDescription": "24-pocket box for socks and undergarments.",
+  "description": "24-pocket box for socks and undergarments. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1199,
+  "compareAtPrice": 1899,
+  "cogs": 884,
+  "sku": "SA-051",
+  "images": [
+    "https://static.markaz.app/pakistan/products/594-377-441835-product-1.jpg",
+    "https://static.markaz.app/pakistan/products/594-377-441835-product-2.jpg",
+    "https://static.markaz.app/pakistan/products/594-377-441835-product-3.jpg",
+    "https://static.markaz.app/pakistan/products/594-377-441835-product-4.jpg",
+    "https://static.markaz.app/pakistan/products/594-377-441835-product-5.jpg"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v51-std",
+      "name": "Standard",
+      "sku": "SA-051-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x 24-Pocket Socks Organizer Box Oxford Fabric",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "24-pocket box for socks and undergarments",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-52",
+  "name": "Large Swiss-Style Medical Storage Box Organizer",
+  "slug": "large-swiss-style-medical-storage-box-organizer",
+  "category": "storage-organizers",
+  "categoryName": "Storage & Organizers",
+  "shortDescription": "First-aid and medicine storage box with handle.",
+  "description": "First-aid and medicine storage box with handle. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1499,
+  "compareAtPrice": 2399,
+  "cogs": 1167,
+  "sku": "SA-052",
+  "images": [
+    "https://static.markaz.app/pakistan/products/691-46-728909-product-1.webp",
+    "https://static.markaz.app/pakistan/products/691-46-728909-product-2.webp",
+    "https://static.markaz.app/pakistan/products/691-46-728909-product-3.webp",
+    "https://static.markaz.app/pakistan/products/691-46-728909-product-4.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v52-std",
+      "name": "Standard",
+      "sku": "SA-052-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Large Swiss-Style Medical Storage Box Organizer",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "First-aid and medicine storage box with handle",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-53",
+  "name": "Multipurpose Storage Organizer for Home, Office and Schools",
+  "slug": "multipurpose-storage-organizer-for-home-office-and-schools",
+  "category": "storage-organizers",
+  "categoryName": "Storage & Organizers",
+  "shortDescription": "Multipurpose organizer for home and office items.",
+  "description": "Multipurpose organizer for home and office items. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1399,
+  "compareAtPrice": 2199,
+  "cogs": 1067,
+  "sku": "SA-053",
+  "images": [
+    "https://static.markaz.app/pakistan/products/3759-377-MZ3759200001HITS-786776001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/3759-377-MZ3759200001HITS-786776001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/3759-377-MZ3759200001HITS-786776001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/3759-377-MZ3759200001HITS-786776001-product-4.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v53-std",
+      "name": "Standard",
+      "sku": "SA-053-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Multipurpose Storage Organizer for Home, Office and Schools",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Multipurpose organizer for home and office items",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-54",
+  "name": "Transparent A4 File Storage Box with Handle",
+  "slug": "transparent-a4-file-storage-box-with-handle",
+  "category": "storage-organizers",
+  "categoryName": "Storage & Organizers",
+  "shortDescription": "Transparent A4 document and file storage box.",
+  "description": "Transparent A4 document and file storage box. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1449,
+  "compareAtPrice": 2299,
+  "cogs": 1126,
+  "sku": "SA-054",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1257-46-661046-product-1.webp",
+    "https://static.markaz.app/pakistan/products/1257-46-661046-product-2.webp",
+    "https://static.markaz.app/pakistan/products/1257-46-661046-product-3.webp",
+    "https://static.markaz.app/pakistan/products/1257-46-661046-product-4.webp",
+    "https://static.markaz.app/pakistan/products/1257-46-661046-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v54-std",
+      "name": "Standard",
+      "sku": "SA-054-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Transparent A4 File Storage Box with Handle",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Transparent A4 document and file storage box",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-55",
+  "name": "3 Layer Rack Shelf Organizer Wooden Shelf Rack",
+  "slug": "3-layer-rack-shelf-organizer-wooden-shelf-rack",
+  "category": "storage-organizers",
+  "categoryName": "Storage & Organizers",
+  "shortDescription": "3-layer wooden rack shelf for kitchen and home.",
+  "description": "3-layer wooden rack shelf for kitchen and home. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1649,
+  "compareAtPrice": 2599,
+  "cogs": 1317,
+  "sku": "SA-055",
+  "images": [
+    "https://static.markaz.app/pakistan/products/271-390-739432-product-1.webp",
+    "https://static.markaz.app/pakistan/products/271-390-739432-product-2.webp",
+    "https://static.markaz.app/pakistan/products/271-390-739432-product-3.webp",
+    "https://static.markaz.app/pakistan/products/271-390-739432-product-4.webp",
+    "https://static.markaz.app/pakistan/products/271-390-739432-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v55-std",
+      "name": "Standard",
+      "sku": "SA-055-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x 3 Layer Rack Shelf Organizer Wooden Shelf Rack",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "3-layer wooden rack shelf for kitchen and home",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-56",
+  "name": "Electric Lint Remover for Clothes & Sweaters",
+  "slug": "electric-lint-remover-for-clothes-sweaters",
+  "category": "appliances",
+  "categoryName": "Appliances",
+  "shortDescription": "Electric lint remover for clothes and sweaters.",
+  "description": "Electric lint remover for clothes and sweaters. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1499,
+  "compareAtPrice": 2399,
+  "cogs": 1167,
+  "sku": "SA-056",
+  "images": [
+    "https://static.markaz.app/pakistan/products/3147-121-MZ3147200048DAZZIN-780788001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/3147-121-MZ3147200048DAZZIN-780788001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/3147-121-MZ3147200048DAZZIN-780788001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/3147-121-MZ3147200048DAZZIN-780788001-product-4.webp",
+    "https://static.markaz.app/pakistan/products/3147-121-MZ3147200048DAZZIN-780788001-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v56-std",
+      "name": "Standard",
+      "sku": "SA-056-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Electric Lint Remover for Clothes & Sweaters",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Electric lint remover for clothes and sweaters",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-57",
+  "name": "X-3 Sonic Rechargeable Electric Toothbrush",
+  "slug": "x-3-sonic-rechargeable-electric-toothbrush",
+  "category": "appliances",
+  "categoryName": "Appliances",
+  "shortDescription": "Sonic rechargeable electric toothbrush.",
+  "description": "Sonic rechargeable electric toothbrush. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 2099,
+  "compareAtPrice": 3399,
+  "cogs": 1767,
+  "sku": "SA-057",
+  "images": [
+    "https://static.markaz.app/pakistan/products/2361-241-MZ2361200294ADES-782708001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/2361-241-MZ2361200294ADES-782708001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/2361-241-MZ2361200294ADES-782708001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/2361-241-MZ2361200294ADES-782708001-product-4.webp",
+    "https://static.markaz.app/pakistan/products/2361-241-MZ2361200294ADES-782708001-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v57-std",
+      "name": "Standard",
+      "sku": "SA-057-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x X-3 Sonic Rechargeable Electric Toothbrush",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Sonic rechargeable electric toothbrush",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-58",
+  "name": "Portable Turbine Washing Machine",
+  "slug": "portable-turbine-washing-machine",
+  "category": "appliances",
+  "categoryName": "Appliances",
+  "shortDescription": "Portable turbine mini washing device for small laundry.",
+  "description": "Portable turbine mini washing device for small laundry. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1599,
+  "compareAtPrice": 2599,
+  "cogs": 1267,
+  "sku": "SA-058",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1472-121-596219-product-1.webp",
+    "https://static.markaz.app/pakistan/products/1472-121-596219-product-2.webp",
+    "https://static.markaz.app/pakistan/products/1472-121-596219-product-3.webp",
+    "https://static.markaz.app/pakistan/products/1472-121-596219-product-4.webp",
+    "https://static.markaz.app/pakistan/products/1472-121-596219-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v58-std",
+      "name": "Standard",
+      "sku": "SA-058-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Portable Turbine Washing Machine",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Portable turbine mini washing device for small laundry",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-59",
+  "name": "EMS Butterfly Massager Black Portable Rechargeable",
+  "slug": "ems-butterfly-massager-black-portable-rechargeable",
+  "category": "appliances",
+  "categoryName": "Appliances",
+  "shortDescription": "Portable rechargeable EMS butterfly massager.",
+  "description": "Portable rechargeable EMS butterfly massager. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1099,
+  "compareAtPrice": 1799,
+  "cogs": 783,
+  "sku": "SA-059",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1533-215-621891-product-1534.webp",
+    "https://static.markaz.app/pakistan/products/1533-215-621891-product-1535.jpg",
+    "https://static.markaz.app/pakistan/products/1533-215-621891-product-1.jpeg",
+    "https://static.markaz.app/pakistan/products/1533-215-621891-product-2.jpeg"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v59-std",
+      "name": "Standard",
+      "sku": "SA-059-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x EMS Butterfly Massager Black Portable Rechargeable",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Portable rechargeable EMS butterfly massager",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-60",
+  "name": "Electric Water Pump Dispenser USB Rechargeable Automatic",
+  "slug": "electric-water-pump-dispenser-usb-rechargeable-automatic",
+  "category": "appliances",
+  "categoryName": "Appliances",
+  "shortDescription": "USB rechargeable automatic water bottle pump dispenser.",
+  "description": "USB rechargeable automatic water bottle pump dispenser. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1899,
+  "compareAtPrice": 2999,
+  "cogs": 1597,
+  "sku": "SA-060",
+  "images": [
+    "https://static.markaz.app/pakistan/products/3872-47-MZ3872200044HLMN-793748001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/3872-47-MZ3872200044HLMN-793748001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/3872-47-MZ3872200044HLMN-793748001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/3872-47-MZ3872200044HLMN-793748001-product-4.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v60-std",
+      "name": "Standard",
+      "sku": "SA-060-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Electric Water Pump Dispenser USB Rechargeable Automatic",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "USB rechargeable automatic water bottle pump dispenser",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-61",
+  "name": "Modern White Bathroom Towel Rack with 4 Bars",
+  "slug": "modern-white-bathroom-towel-rack-with-4-bars",
+  "category": "bathroom",
+  "categoryName": "Bathroom",
+  "shortDescription": "4-bar towel rack for bathroom.",
+  "description": "4-bar towel rack for bathroom. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1449,
+  "compareAtPrice": 2299,
+  "cogs": 1136,
+  "sku": "SA-061",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1257-50-654792-product-1.webp",
+    "https://static.markaz.app/pakistan/products/1257-50-654792-product-2.webp",
+    "https://static.markaz.app/pakistan/products/1257-50-654792-product-3.webp",
+    "https://static.markaz.app/pakistan/products/1257-50-654792-product-4.webp",
+    "https://static.markaz.app/pakistan/products/1257-50-654792-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v61-std",
+      "name": "Standard",
+      "sku": "SA-061-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Modern White Bathroom Towel Rack with 4 Bars",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "4-bar towel rack for bathroom",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-62",
+  "name": "Modern Toilet Brush & Trash Can Set White Plastic",
+  "slug": "modern-toilet-brush-trash-can-set-white-plastic",
+  "category": "bathroom",
+  "categoryName": "Bathroom",
+  "shortDescription": "Toilet brush with trash can set.",
+  "description": "Toilet brush with trash can set. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1749,
+  "compareAtPrice": 2799,
+  "cogs": 1447,
+  "sku": "SA-062",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1257-46-661169-product-1.webp",
+    "https://static.markaz.app/pakistan/products/1257-46-661169-product-2.webp",
+    "https://static.markaz.app/pakistan/products/1257-46-661169-product-3.webp",
+    "https://static.markaz.app/pakistan/products/1257-46-661169-product-4.webp",
+    "https://static.markaz.app/pakistan/products/1257-46-661169-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v62-std",
+      "name": "Standard",
+      "sku": "SA-062-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Modern Toilet Brush & Trash Can Set White Plastic",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Toilet brush with trash can set",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-63",
+  "name": "Premium SUS 304 Stainless Steel Matte Muslim Shower Head Set",
+  "slug": "premium-sus-304-stainless-steel-matte-muslim-shower-head-set",
+  "category": "bathroom",
+  "categoryName": "Bathroom",
+  "shortDescription": "Stainless steel matte Muslim shower head set.",
+  "description": "Stainless steel matte Muslim shower head set. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1399,
+  "compareAtPrice": 2199,
+  "cogs": 1067,
+  "sku": "SA-063",
+  "images": [
+    "https://static.markaz.app/pakistan/products/3192-50-MZ3192200004PEMTPK-762019001-product-1.webp",
+    "https://static.markaz.app/pakistan/products/3192-50-MZ3192200004PEMTPK-762019001-product-2.webp",
+    "https://static.markaz.app/pakistan/products/3192-50-MZ3192200004PEMTPK-762019001-product-3.webp",
+    "https://static.markaz.app/pakistan/products/3192-50-MZ3192200004PEMTPK-762019001-product-4.webp",
+    "https://static.markaz.app/pakistan/products/3192-50-MZ3192200004PEMTPK-762019001-product-5.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v63-std",
+      "name": "Standard",
+      "sku": "SA-063-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Premium SUS 304 Stainless Steel Matte Muslim Shower Head Set",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Stainless steel matte Muslim shower head set",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-64",
+  "name": "Wall-Mounted Hair Dryer Holder with Plug & Geometric Design",
+  "slug": "wall-mounted-hair-dryer-holder-with-plug-geometric-design",
+  "category": "bathroom",
+  "categoryName": "Bathroom",
+  "shortDescription": "Wall-mounted hair dryer holder with plug slot.",
+  "description": "Wall-mounted hair dryer holder with plug slot. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 1599,
+  "compareAtPrice": 2599,
+  "cogs": 1258,
+  "sku": "SA-064",
+  "images": [
+    "https://static.markaz.app/pakistan/products/1445-50-635950-product-1.webp",
+    "https://static.markaz.app/pakistan/products/1445-50-635950-product-2.webp",
+    "https://static.markaz.app/pakistan/products/1445-50-635950-product-3.webp",
+    "https://static.markaz.app/pakistan/products/1445-50-635950-product-4.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v64-std",
+      "name": "Standard",
+      "sku": "SA-064-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x Wall-Mounted Hair Dryer Holder with Plug & Geometric Design",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Wall-mounted hair dryer holder with plug slot",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
+},
+{
+  "id": "prod-65",
+  "name": "ABS Plastic Bathroom Mirror Cleaner Wiper",
+  "slug": "abs-plastic-bathroom-mirror-cleaner-wiper",
+  "category": "bathroom",
+  "categoryName": "Bathroom",
+  "shortDescription": "Wiper for cleaning bathroom mirrors and glass.",
+  "description": "Wiper for cleaning bathroom mirrors and glass. A practical everyday solution for Pakistani homes, delivered to your doorstep with Cash on Delivery. Pay only when your parcel arrives, with a 7-day easy return for peace of mind.",
+  "price": 999,
+  "compareAtPrice": 1599,
+  "cogs": 667,
+  "sku": "SA-065",
+  "images": [
+    "https://static.markaz.app/pakistan/products/2221-121-701801-product-3.webp",
+    "https://static.markaz.app/pakistan/products/2221-121-701801-product-1.webp",
+    "https://static.markaz.app/pakistan/products/2221-121-701801-product-2.webp",
+    "https://static.markaz.app/pakistan/products/2221-121-701801-product-5.webp",
+    "https://static.markaz.app/pakistan/products/2221-121-701801-product-4.webp"
+  ],
+  "stock": 50,
+  "lowStockThreshold": 5,
+  "variants": [
+    {
+      "id": "v65-std",
+      "name": "Standard",
+      "sku": "SA-065-STD",
+      "stock": 50
+    }
+  ],
+  "rating": 0,
+  "reviewCount": 0,
+  "isNewArrival": true,
+  "isPublished": true,
+  "supplierName": "Markaz",
+  "specifications": {
+    "Package Includes": "1 x ABS Plastic Bathroom Mirror Cleaner Wiper",
+    "Delivery": "3-5 working days, Cash on Delivery",
+    "Returns": "7-day easy return"
+  },
+  "features": [
+    "Wiper for cleaning bathroom mirrors and glass",
+    "Easy to use at home, no complicated setup",
+    "Compact, space-saving design",
+    "Cash on Delivery all over Pakistan",
+    "7-day easy return"
+  ],
+  "createdAt": "2026-12-25T00:00:00Z",
+  "updatedAt": "2026-12-25T00:00:00Z"
 }
 ];
 
