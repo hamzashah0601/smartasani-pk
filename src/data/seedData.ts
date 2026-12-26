@@ -5307,8 +5307,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 1027,
     "sku": "SA-109",
     "images": [
-      "https://static.markaz.app/pakistan/products/2702-512-731492-product-512.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-731492-product-2.webp"
+      "https://static.markaz.app/pakistan/products/511-47-731492-product-512.webp",
+      "https://static.markaz.app/pakistan/products/511-47-731492-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -5581,9 +5581,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 3198,
     "sku": "SA-115",
     "images": [
-      "https://static.markaz.app/pakistan/products/2702-512-795608-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-795608-product-2.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-795608-product-3.webp"
+      "https://static.markaz.app/pakistan/products/3735-46-MZ3735200025LYCT-795608001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3735-46-MZ3735200025LYCT-795608001-product-3.webp",
+      "https://static.markaz.app/pakistan/products/3735-46-MZ3735200025LYCT-795608001-product-4.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -5627,9 +5627,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 967,
     "sku": "SA-116",
     "images": [
-      "https://static.markaz.app/pakistan/products/3895-175-793309-product-1.webp",
-      "https://static.markaz.app/pakistan/products/3895-175-793309-product-2.webp",
-      "https://static.markaz.app/pakistan/products/3895-175-793309-product-3.webp"
+      "https://static.markaz.app/pakistan/products/4297-116-MZ4297200038ANHB-793309001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/4297-116-MZ4297200038ANHB-793309001-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -5673,9 +5672,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 2068,
     "sku": "SA-117",
     "images": [
-      "https://static.markaz.app/pakistan/products/1261-101-292029-product-1.jpeg",
-      "https://static.markaz.app/pakistan/products/1261-101-292029-product-2.jpeg",
-      "https://static.markaz.app/pakistan/products/1261-101-292029-product-3.jpeg"
+      "https://static.markaz.app/pakistan/products/578-116-292029-product-1.webp",
+      "https://static.markaz.app/pakistan/products/578-116-292029-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -5719,9 +5717,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 1697,
     "sku": "SA-118",
     "images": [
-      "https://static.markaz.app/pakistan/products/2702-512-793950-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-793950-product-2.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-793950-product-3.webp"
+      "https://static.markaz.app/pakistan/products/3872-116-MZ3872200059HLMN-793950001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3872-116-MZ3872200059HLMN-793950001-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -5765,9 +5762,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 2608,
     "sku": "SA-119",
     "images": [
-      "https://static.markaz.app/pakistan/products/1600-103-373050-product-1.jpeg",
-      "https://static.markaz.app/pakistan/products/1600-103-373050-product-2.jpeg",
-      "https://static.markaz.app/pakistan/products/1600-103-373050-product-3.jpeg"
+      "https://static.markaz.app/pakistan/products/578-90-373050-product-1.jpg",
+      "https://static.markaz.app/pakistan/products/578-90-373050-product-2.jpg"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -5811,9 +5807,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 2147,
     "sku": "SA-120",
     "images": [
-      "https://static.markaz.app/pakistan/products/2702-512-795025-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-795025-product-2.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-795025-product-3.webp"
+      "https://static.markaz.app/pakistan/products/4616-377-MZ4616200002ALKMPCRP-793146001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/4616-377-MZ4616200003ALKMPCRP-794292001-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -5857,9 +5852,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 698,
     "sku": "SA-121",
     "images": [
-      "https://static.markaz.app/pakistan/products/1261-101-221712-product-1.jpg",
-      "https://static.markaz.app/pakistan/products/1261-101-221712-product-2.jpg",
-      "https://static.markaz.app/pakistan/products/1261-101-221712-product-3.jpg"
+      "https://static.markaz.app/pakistan/products/571-40378-221712-product-1.jpeg",
+      "https://static.markaz.app/pakistan/products/571-40378-221712-product-2.jpeg"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -5903,9 +5897,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 848,
     "sku": "SA-122",
     "images": [
-      "https://static.markaz.app/pakistan/products/1261-101-309122-product-1.jpg",
-      "https://static.markaz.app/pakistan/products/1261-101-309122-product-2.jpg",
-      "https://static.markaz.app/pakistan/products/1261-101-309122-product-3.jpg"
+      "https://static.markaz.app/pakistan/products/133-46-309122-product-1.jpeg",
+      "https://static.markaz.app/pakistan/products/133-46-309122-product-2.jpeg"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -5949,9 +5942,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 657,
     "sku": "SA-123",
     "images": [
-      "https://static.markaz.app/pakistan/products/1261-101-441829-product-1.jpg",
-      "https://static.markaz.app/pakistan/products/1261-101-441829-product-2.jpg",
-      "https://static.markaz.app/pakistan/products/1261-101-441829-product-3.jpg"
+      "https://static.markaz.app/pakistan/products/594-377-441829-product-1.jpg",
+      "https://static.markaz.app/pakistan/products/594-377-441829-product-2.jpg"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -5995,9 +5987,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 1267,
     "sku": "SA-124",
     "images": [
-      "https://static.markaz.app/pakistan/products/2702-512-777667-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-777667-product-2.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-777667-product-3.webp"
+      "https://static.markaz.app/pakistan/products/3497-90-MZ3497200732FLCEAS-777667001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3497-90-MZ3497200732FLCEAS-777667001-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6041,9 +6032,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 998,
     "sku": "SA-125",
     "images": [
-      "https://static.markaz.app/pakistan/products/2702-512-794742-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-794742-product-2.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-794742-product-3.webp"
+      "https://static.markaz.app/pakistan/products/4809-46-MZ4809200007MT-794742001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/4809-46-MZ4809200007MT-794742001-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6087,9 +6077,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 1338,
     "sku": "SA-126",
     "images": [
-      "https://static.markaz.app/pakistan/products/2702-512-777335-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-777335-product-2.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-777335-product-3.webp"
+      "https://static.markaz.app/pakistan/products/3497-49-MZ3497200533FLCEAS-777335001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3497-49-MZ3497200533FLCEAS-777335001-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6133,9 +6122,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 2167,
     "sku": "SA-127",
     "images": [
-      "https://static.markaz.app/pakistan/products/1261-101-720675-product-1.jpg",
-      "https://static.markaz.app/pakistan/products/1261-101-720675-product-2.jpg",
-      "https://static.markaz.app/pakistan/products/1261-101-720675-product-3.jpg"
+      "https://static.markaz.app/pakistan/products/1773-223-720675-product-1.webp",
+      "https://static.markaz.app/pakistan/products/1773-223-720675-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6179,9 +6167,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 1263,
     "sku": "SA-128",
     "images": [
-      "https://static.markaz.app/pakistan/products/1600-103-484459-product-1.jpeg",
-      "https://static.markaz.app/pakistan/products/1600-103-484459-product-2.jpeg",
-      "https://static.markaz.app/pakistan/products/1600-103-484459-product-3.jpeg"
+      "https://static.markaz.app/pakistan/products/578-343-484459-product-1.jpg",
+      "https://static.markaz.app/pakistan/products/578-343-484459-product-2.jpg"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6225,9 +6212,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 2367,
     "sku": "SA-129",
     "images": [
-      "https://static.markaz.app/pakistan/products/2361-47-764310-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2361-47-764310-product-2.webp",
-      "https://static.markaz.app/pakistan/products/2361-47-764310-product-3.webp"
+      "https://static.markaz.app/pakistan/products/2629-120-MZ2629200036ZZJJOETR-764310001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/2629-120-MZ2629200036ZZJJOETR-764310001-product-3.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6271,9 +6257,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 1108,
     "sku": "SA-130",
     "images": [
-      "https://static.markaz.app/pakistan/products/1675-390-656049-product-1.webp",
-      "https://static.markaz.app/pakistan/products/1675-390-656049-product-2.webp",
-      "https://static.markaz.app/pakistan/products/1675-390-656049-product-3.webp"
+      "https://static.markaz.app/pakistan/products/1257-116-656049-product-1.webp",
+      "https://static.markaz.app/pakistan/products/1257-116-656049-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6317,9 +6302,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 1579,
     "sku": "SA-131",
     "images": [
-      "https://static.markaz.app/pakistan/products/1675-390-656060-product-1.webp",
-      "https://static.markaz.app/pakistan/products/1675-390-656060-product-2.webp",
-      "https://static.markaz.app/pakistan/products/1675-390-656060-product-3.webp"
+      "https://static.markaz.app/pakistan/products/1257-116-656060-product-1.webp",
+      "https://static.markaz.app/pakistan/products/1257-116-656060-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6363,9 +6347,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 1563,
     "sku": "SA-132",
     "images": [
-      "https://static.markaz.app/pakistan/products/2702-512-768101-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-768101-product-2.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-768101-product-3.webp"
+      "https://static.markaz.app/pakistan/products/3273-116-MZ3273200025ALHNSE-768101001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3273-116-MZ3273200025ALHNSE-768101001-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6409,9 +6392,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 1608,
     "sku": "SA-133",
     "images": [
-      "https://static.markaz.app/pakistan/products/1261-101-302315-product-1.jpg",
-      "https://static.markaz.app/pakistan/products/1261-101-302315-product-2.jpg",
-      "https://static.markaz.app/pakistan/products/1261-101-302315-product-3.jpg"
+      "https://static.markaz.app/pakistan/products/57-116-302315-product-1.jpg",
+      "https://static.markaz.app/pakistan/products/57-116-302315-product-2.jpg"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6455,9 +6437,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 657,
     "sku": "SA-134",
     "images": [
-      "https://static.markaz.app/pakistan/products/1600-103-557053-product-1.jpeg",
-      "https://static.markaz.app/pakistan/products/1600-103-557053-product-2.jpeg",
-      "https://static.markaz.app/pakistan/products/1600-103-557053-product-3.jpeg"
+      "https://static.markaz.app/pakistan/products/1472-116-557053-product-1.webp",
+      "https://static.markaz.app/pakistan/products/1472-116-557053-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6501,9 +6482,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 717,
     "sku": "SA-135",
     "images": [
-      "https://static.markaz.app/pakistan/products/3895-175-792492-product-1.webp",
-      "https://static.markaz.app/pakistan/products/3895-175-792492-product-2.webp",
-      "https://static.markaz.app/pakistan/products/3895-175-792492-product-3.webp"
+      "https://static.markaz.app/pakistan/products/3157-241-MZ3157200165AAOESE-792492001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3157-241-MZ3157200165AAOESE-792492001-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6547,9 +6527,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 896,
     "sku": "SA-136",
     "images": [
-      "https://static.markaz.app/pakistan/products/1261-101-626617-product-1.jpg",
-      "https://static.markaz.app/pakistan/products/1261-101-626617-product-2.jpg",
-      "https://static.markaz.app/pakistan/products/1261-101-626617-product-3.jpg"
+      "https://static.markaz.app/pakistan/products/1675-50-626617-product-1.webp",
+      "https://static.markaz.app/pakistan/products/1675-50-626617-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6593,9 +6572,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 788,
     "sku": "SA-137",
     "images": [
-      "https://static.markaz.app/pakistan/products/2702-512-749004-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-749004-product-2.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-749004-product-3.webp"
+      "https://static.markaz.app/pakistan/products/2910-50-749004-product-1.webp",
+      "https://static.markaz.app/pakistan/products/2910-50-749004-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6639,9 +6617,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 747,
     "sku": "SA-138",
     "images": [
-      "https://static.markaz.app/pakistan/products/1261-101-426857-product-1.jpg",
-      "https://static.markaz.app/pakistan/products/1261-101-426857-product-2.jpg",
-      "https://static.markaz.app/pakistan/products/1261-101-426857-product-3.jpg"
+      "https://static.markaz.app/pakistan/products/1675-101-426857-product-1.webp",
+      "https://static.markaz.app/pakistan/products/1675-101-426857-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6685,9 +6662,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 868,
     "sku": "SA-139",
     "images": [
-      "https://static.markaz.app/pakistan/products/2702-512-795267-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-795267-product-2.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-795267-product-3.webp"
+      "https://static.markaz.app/pakistan/products/3157-241-MZ3157200197AAOESE-795267001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3157-241-MZ3157200197AAOESE-795267001-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6731,9 +6707,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 1317,
     "sku": "SA-140",
     "images": [
-      "https://static.markaz.app/pakistan/products/2702-512-782797-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-782797-product-2.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-782797-product-3.webp"
+      "https://static.markaz.app/pakistan/products/3229-105-MZ3229200037DYDSHB-782797001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3229-105-MZ3229200037DYDSHB-782797001-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6777,9 +6752,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 1685,
     "sku": "SA-141",
     "images": [
-      "https://static.markaz.app/pakistan/products/1675-390-649672-product-1.webp",
-      "https://static.markaz.app/pakistan/products/1675-390-649672-product-2.webp",
-      "https://static.markaz.app/pakistan/products/1675-390-649672-product-3.webp"
+      "https://static.markaz.app/pakistan/products/578-105-649672-product-1.webp",
+      "https://static.markaz.app/pakistan/products/578-105-649672-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6823,9 +6797,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 1518,
     "sku": "SA-142",
     "images": [
-      "https://static.markaz.app/pakistan/products/2702-512-791316-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-791316-product-2.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-791316-product-3.webp"
+      "https://static.markaz.app/pakistan/products/3157-105-MZ3157200041AAOESE-791316001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3157-105-MZ3157200041AAOESE-791316001-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6869,9 +6842,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 1318,
     "sku": "SA-143",
     "images": [
-      "https://static.markaz.app/pakistan/products/2702-512-792194-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-792194-product-2.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-792194-product-3.webp"
+      "https://static.markaz.app/pakistan/products/3229-105-MZ3229200048DYDSHB-792194001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3229-105-MZ3229200048DYDSHB-792194001-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -6915,9 +6887,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 1767,
     "sku": "SA-144",
     "images": [
-      "https://static.markaz.app/pakistan/products/2702-512-737129-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-737129-product-2.webp",
-      "https://static.markaz.app/pakistan/products/2702-512-737129-product-3.webp"
+      "https://static.markaz.app/pakistan/products/1675-105-737129-product-1.webp",
+      "https://static.markaz.app/pakistan/products/1675-105-737129-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
