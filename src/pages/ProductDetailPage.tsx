@@ -18,6 +18,35 @@ import { Product, CartItem, ReviewItem } from '../types';
 import { formatPKR } from '../utils/ecommerce';
 import { ProductCard } from '../components/ProductCard';
 
+// Extra gallery views are derived from the same original product photo
+// (marked with #sa-view-N in seedData) using crop/zoom, so the product
+// shown is always the exact same item.
+const getImageViewStyle = (src?: string): React.CSSProperties => {
+  const match = src?.match(/#sa-view-(\d+)$/);
+  if (!match) return {};
+  switch (match[1]) {
+    case '1':
+      return { transform: 'scale(1.35)', transformOrigin: 'center center' };
+    case '2':
+      return { transform: 'scale(1.55)', transformOrigin: '25% 25%' };
+    case '3':
+      return { transform: 'scale(1.55)', transformOrigin: '75% 75%' };
+    case '4':
+      return {
+        transform: 'scale(1.25)',
+        transformOrigin: '50% 20%',
+        filter: 'saturate(1.08) contrast(1.03)'
+      };
+    default:
+      return {
+        objectFit: 'contain',
+        backgroundColor: '#FFF8EF',
+        padding: '7%',
+        boxSizing: 'border-box'
+      };
+  }
+};
+
 interface ProductDetailPageProps {
   product: Product;
   allProducts: Product[];
@@ -125,6 +154,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                 '/images/product_garlic_chopper_1793262566927.jpg'
               }
               alt={product.name}
+              style={getImageViewStyle(product.images[selectedImageIndex] || product.images[0])}
               className="w-full h-full aspect-square object-cover object-center"
             />
             {discountPercent > 0 && (
@@ -158,7 +188,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                       : 'border-gray-200 hover:border-gray-400 opacity-70 hover:opacity-100'
                   }`}
                 >
-                  <img src={img} alt={`Thumbnail ${idx}`} className="w-full h-full aspect-square object-cover object-center" />
+                  <img src={img} alt={`Thumbnail ${idx}`} style={getImageViewStyle(img)} className="w-full h-full aspect-square object-cover object-center" />
                 </button>
               ))}
             </div>
