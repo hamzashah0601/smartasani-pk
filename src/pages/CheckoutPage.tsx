@@ -604,11 +604,11 @@ export const CheckoutPage: React.FC<CheckoutPageProps> = ({
           <div className="space-y-3 max-h-72 overflow-y-auto pr-1 no-scrollbar">
             {items.map((item, idx) => (
               <div key={idx} className="flex items-center gap-3">
-                <div className="relative w-12 h-12 bg-gray-50 rounded-lg p-1 border shrink-0">
+                <div className="relative w-12 h-12 aspect-square bg-gray-50 rounded-lg border shrink-0 overflow-hidden">
                   <img
                     src={item.product.images[0] || '/images/product_garlic_chopper_1793262566927.jpg'}
                     alt={item.product.name}
-                    className="w-full h-full object-contain"
+                    className="w-full h-full aspect-square object-cover object-center"
                   />
                   <span className="absolute -top-1.5 -right-1.5 w-4 h-4 bg-[#FF4B20] text-white text-[10px] font-bold rounded-full flex items-center justify-center">
                     {item.quantity}

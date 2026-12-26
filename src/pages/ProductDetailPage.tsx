@@ -117,7 +117,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
         {/* LEFT: Image Gallery */}
         <div className="lg:col-span-6 space-y-4">
-          <div className="relative aspect-square w-full rounded-2xl bg-white border border-gray-200 overflow-hidden shadow-xs flex items-center justify-center p-4">
+          <div className="relative aspect-square w-full rounded-2xl bg-white border border-gray-200 overflow-hidden shadow-xs">
             <img
               src={
                 product.images[selectedImageIndex] ||
@@ -125,7 +125,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                 '/images/product_garlic_chopper_1793262566927.jpg'
               }
               alt={product.name}
-              className="w-full h-full object-contain"
+              className="w-full h-full aspect-square object-cover object-center"
             />
             {discountPercent > 0 && (
               <span className="absolute top-4 left-4 bg-[#FF4B20] text-white text-xs font-black px-3 py-1 rounded-md uppercase tracking-wider shadow-xs">
@@ -152,13 +152,13 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
                 <button
                   key={idx}
                   onClick={() => setSelectedImageIndex(idx)}
-                  className={`w-20 h-20 rounded-xl border-2 overflow-hidden bg-white p-1 transition-all cursor-pointer shrink-0 ${
+                  className={`w-20 h-20 aspect-square rounded-xl border-2 overflow-hidden bg-white transition-all cursor-pointer shrink-0 ${
                     selectedImageIndex === idx
                       ? 'border-[#FF4B20] shadow-xs'
                       : 'border-gray-200 hover:border-gray-400 opacity-70 hover:opacity-100'
                   }`}
                 >
-                  <img src={img} alt={`Thumbnail ${idx}`} className="w-full h-full object-contain" />
+                  <img src={img} alt={`Thumbnail ${idx}`} className="w-full h-full aspect-square object-cover object-center" />
                 </button>
               ))}
             </div>
