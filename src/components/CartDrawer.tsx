@@ -133,7 +133,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   <img
                     src={item.product.images[0] || '/images/product_garlic_chopper_1793262566927.jpg'}
                     alt={item.product.name}
-                    className="w-16 h-16 object-contain rounded-lg bg-gray-50 p-1 shrink-0 border border-gray-100"
+                    className="w-16 h-16 aspect-square object-cover object-center rounded-lg bg-gray-50 shrink-0 border border-gray-100"
                   />
                   <div className="flex-1 min-w-0 flex flex-col justify-between">
                     <div>

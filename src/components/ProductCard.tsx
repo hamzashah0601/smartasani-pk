@@ -36,15 +36,15 @@ export const ProductCard: React.FC<ProductCardProps> = ({
   return (
     <div
       onClick={() => onSelectProduct(product)}
-      className="group relative bg-white rounded-xl border border-gray-200/80 hover:border-[#FF4B20]/40 shadow-xs hover:shadow-md transition-all duration-200 flex flex-col justify-between overflow-hidden cursor-pointer"
+      className="group relative bg-white rounded-[22px] border border-[#EEE2CB] hover:border-[#C99A2C]/60 shadow-[0_10px_26px_rgba(6,46,37,0.06)] hover:shadow-[0_14px_32px_rgba(6,46,37,0.12)] transition-all duration-200 flex flex-col justify-between overflow-hidden cursor-pointer"
     >
       {/* Top Image Container */}
-      <div className="relative aspect-square w-full overflow-hidden bg-gray-50 flex items-center justify-center p-2">
+      <div className="relative aspect-square w-full overflow-hidden bg-gray-50">
         <img
           src={product.images[0] || '/images/product_garlic_chopper_1793262566927.jpg'}
           alt={product.name}
           referrerPolicy="no-referrer"
-          className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
+          className="w-full h-full aspect-square object-cover object-center group-hover:scale-105 transition-transform duration-300"
           loading="lazy"
           onError={(e) => {
             (e.target as HTMLImageElement).src =
@@ -55,12 +55,12 @@ export const ProductCard: React.FC<ProductCardProps> = ({
         {/* Badges on top left */}
         <div className="absolute top-2 left-2 flex flex-col gap-1 items-start z-10">
           {discountPercent > 0 && (
-            <span className="bg-[#FF4B20] text-white text-[10px] font-extrabold px-2 py-0.5 rounded shadow-xs uppercase tracking-wide">
+            <span className="bg-[#C99A2C] text-[#062E25] text-[10px] font-extrabold px-2 py-0.5 rounded-full shadow-xs uppercase tracking-wide">
               {discountPercent}% OFF
             </span>
           )}
           {product.isBestSeller && (
-            <span className="bg-[#075C43] text-white text-[9px] font-bold px-1.5 py-0.5 rounded shadow-xs uppercase">
+            <span className="bg-[#0A4A39] text-white text-[9px] font-bold px-1.5 py-0.5 rounded shadow-xs uppercase">
               Best Seller
             </span>
           )}
@@ -76,8 +76,8 @@ export const ProductCard: React.FC<ProductCardProps> = ({
           onClick={handleWishlistClick}
           className={`absolute top-2 right-2 p-1.5 rounded-full backdrop-blur-xs transition-colors z-10 cursor-pointer ${
             isWishlisted
-              ? 'bg-[#FF4B20] text-white'
-              : 'bg-white/80 hover:bg-white text-gray-600 hover:text-[#FF4B20]'
+              ? 'bg-[#C99A2C] text-[#062E25]'
+              : 'bg-white/80 hover:bg-white text-gray-600 hover:text-[#C99A2C]'
           } shadow-xs`}
           title={isWishlisted ? 'Remove from wishlist' : 'Add to wishlist'}
           aria-label="Wishlist"
@@ -97,18 +97,18 @@ export const ProductCard: React.FC<ProductCardProps> = ({
       <div className="p-3 sm:p-4 flex flex-col flex-1 justify-between gap-2.5">
         <div>
           {/* Category */}
-          <span className="text-[10px] font-bold tracking-wider uppercase text-gray-600">
+          <span className="text-[10px] font-black tracking-wider uppercase text-[#A87C16]">
             {product.categoryName || 'Kitchen Gadgets'}
           </span>
 
           {/* Product Name */}
-          <h3 className="text-xs sm:text-sm font-bold text-[#202020] line-clamp-2 mt-0.5 group-hover:text-[#075C43] transition-colors leading-snug">
+          <h3 className="text-xs sm:text-sm font-bold text-[#202020] line-clamp-2 mt-0.5 group-hover:text-[#0A4A39] transition-colors leading-snug">
             {product.name}
           </h3>
 
           {/* Rating */}
           <div className="flex items-center gap-1 mt-1 text-[11px] text-gray-500">
-            <div className="flex items-center text-amber-500">
+            <div className="flex items-center text-[#C99A2C]">
               <Star className="w-3 h-3 fill-current" />
             </div>
             <span className="font-bold text-gray-700">{product.rating.toFixed(1)}</span>
@@ -123,7 +123,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
         <div className="pt-2 border-t border-gray-100 flex items-center justify-between gap-2">
           <div className="flex flex-col">
             <div className="flex items-baseline gap-1.5">
-              <span className="text-sm sm:text-base font-extrabold text-[#063D31] tracking-tight">
+              <span className="text-sm sm:text-base font-extrabold text-[#062E25] tracking-tight">
                 {formatPKR(product.price)}
               </span>
               {product.compareAtPrice > product.price && (
@@ -132,16 +132,16 @@ export const ProductCard: React.FC<ProductCardProps> = ({
                 </span>
               )}
             </div>
-            <span className="text-[9px] text-[#075C43] font-bold">Free Shipping • COD</span>
+            <span className="text-[9px] text-[#0A4A39] font-bold">Free Shipping • COD</span>
           </div>
 
           <button
             onClick={handleAddToCartClick}
             disabled={product.stock <= 0}
-            className={`px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer ${
+            className={`px-3.5 py-1.5 rounded-full text-xs font-black flex items-center gap-1.5 transition-all shadow-xs cursor-pointer ${
               product.stock <= 0
                 ? 'bg-gray-200 text-gray-500 cursor-not-allowed'
-                : 'bg-[#FF4B20] hover:bg-[#e03d15] text-white active:scale-95'
+                : 'bg-[#062E25] hover:bg-[#0A4A39] text-[#F5D98B] active:scale-95'
             }`}
           >
             <ShoppingBag className="w-3.5 h-3.5" />
