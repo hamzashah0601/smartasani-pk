@@ -7321,12 +7321,12 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 697,
     "sku": "SA-146",
     "images": [
-      "https://static.markaz.app/pakistan/products/2819-121-MZ2819200005WNSP-763745001-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2819-121-MZ2819200005WNSP-763745001-product-2.webp",
-      "https://static.markaz.app/pakistan/products/2819-121-MZ2819200005WNSP-763745001-product-3.webp",
-      "https://static.markaz.app/pakistan/products/2819-121-MZ2819200005WNSP-763745001-product-4.webp",
-      "https://static.markaz.app/pakistan/products/2819-121-MZ2819200005WNSP-763745002-product-1.webp",
-      "https://static.markaz.app/pakistan/products/2819-121-MZ2819200005WNSP-763745002-product-2.webp"
+      "https://static.markaz.app/pakistan/products/3147-389-MZ3147200024DAZZIN-763745001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3147-389-MZ3147200024DAZZIN-763745001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/3147-389-MZ3147200024DAZZIN-763745001-product-3.webp",
+      "https://static.markaz.app/pakistan/products/3147-389-MZ3147200024DAZZIN-763745001-product-4.webp",
+      "https://static.markaz.app/pakistan/products/3147-389-MZ3147200024DAZZIN-763745002-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3147-389-MZ3147200024DAZZIN-763745002-product-2.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
