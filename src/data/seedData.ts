@@ -9232,12 +9232,12 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 597,
     "sku": "SA-185",
     "images": [
-      "https://static.markaz.app/images/product_images/2026-11/29/793746_1.jpg",
-      "https://static.markaz.app/images/product_images/2026-11/29/793746_1.jpg#sa-view-1",
-      "https://static.markaz.app/images/product_images/2026-11/29/793746_1.jpg#sa-view-2",
-      "https://static.markaz.app/images/product_images/2026-11/29/793746_1.jpg#sa-view-3",
-      "https://static.markaz.app/images/product_images/2026-11/29/793746_1.jpg#sa-view-4",
-      "https://static.markaz.app/images/product_images/2026-11/29/793746_1.jpg#sa-view-5"
+      "https://static.markaz.app/pakistan/products/3872-47-MZ3872200043HLMN-793746001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3872-47-MZ3872200043HLMN-793746001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/3872-47-MZ3872200043HLMN-793746001-product-1.webp#sa-view-2",
+      "https://static.markaz.app/pakistan/products/3872-47-MZ3872200043HLMN-793746001-product-1.webp#sa-view-3",
+      "https://static.markaz.app/pakistan/products/3872-47-MZ3872200043HLMN-793746001-product-1.webp#sa-view-4",
+      "https://static.markaz.app/pakistan/products/3872-47-MZ3872200043HLMN-793746001-product-1.webp#sa-view-5"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -9281,12 +9281,12 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 648,
     "sku": "SA-186",
     "images": [
-      "https://static.markaz.app/images/product_images/2026-07/24/666790_1.jpg",
-      "https://static.markaz.app/images/product_images/2026-07/24/666790_2.jpg",
-      "https://static.markaz.app/images/product_images/2026-07/24/666790_3.jpg",
-      "https://static.markaz.app/images/product_images/2026-07/24/666790_1.jpg#sa-view-1",
-      "https://static.markaz.app/images/product_images/2026-07/24/666790_2.jpg#sa-view-2",
-      "https://static.markaz.app/images/product_images/2026-07/24/666790_3.jpg#sa-view-3"
+      "https://static.markaz.app/pakistan/products/1347-379-666790-product-1.webp",
+      "https://static.markaz.app/pakistan/products/1347-379-666790-product-2.webp",
+      "https://static.markaz.app/pakistan/products/1347-379-666790-product-3.webp",
+      "https://static.markaz.app/pakistan/products/1347-379-666790-product-4.webp",
+      "https://static.markaz.app/pakistan/products/1347-379-666790-product-5.webp",
+      "https://static.markaz.app/pakistan/products/1347-379-666790-product-6.webp"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
