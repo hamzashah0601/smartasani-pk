@@ -27,8 +27,8 @@ import {
 import { calculateGrossProfit, calculateNetProfit } from './ecommerce';
 
 const KEYS = {
-  PRODUCTS: 'smartasani_products_v16',
-  CATEGORIES: 'smartasani_categories_v16',
+  PRODUCTS: 'smartasani_products_v17',
+  CATEGORIES: 'smartasani_categories_v17',
   ORDERS: 'smartasani_orders_v1',
   DISCOUNTS: 'smartasani_discounts_v1',
   EXPENSES: 'smartasani_expenses_v1',
