@@ -9722,12 +9722,12 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 618,
     "sku": "SA-195",
     "images": [
-      "https://static.markaz.app/pakistan/products/4297-50-MZ4297200007ANHB-792638001-product-1.webp",
-      "https://static.markaz.app/pakistan/products/4297-50-MZ4297200007ANHB-792638001-product-1.webp#sa-view-1",
-      "https://static.markaz.app/pakistan/products/4297-50-MZ4297200007ANHB-792638001-product-1.webp#sa-view-2",
-      "https://static.markaz.app/pakistan/products/4297-50-MZ4297200007ANHB-792638001-product-1.webp#sa-view-3",
-      "https://static.markaz.app/pakistan/products/4297-50-MZ4297200007ANHB-792638001-product-1.webp#sa-view-4",
-      "https://static.markaz.app/pakistan/products/4297-50-MZ4297200007ANHB-792638001-product-1.webp#sa-view-5"
+      "https://static.markaz.app/pakistan/products/4106-46-MZ4106200009ALANCASE-792638001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/4106-46-MZ4106200009ALANCASE-792638001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/4106-46-MZ4106200009ALANCASE-792638001-product-1.webp#sa-view-2",
+      "https://static.markaz.app/pakistan/products/4106-46-MZ4106200009ALANCASE-792638001-product-1.webp#sa-view-3",
+      "https://static.markaz.app/pakistan/products/4106-46-MZ4106200009ALANCASE-792638001-product-1.webp#sa-view-4",
+      "https://static.markaz.app/pakistan/products/4106-46-MZ4106200009ALANCASE-792638001-product-1.webp#sa-view-5"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
@@ -9820,12 +9820,12 @@ export const INITIAL_PRODUCTS: Product[] = [
     "cogs": 616,
     "sku": "SA-197",
     "images": [
-      "https://static.markaz.app/pakistan/products/1675-46-641042-product-1.jpg",
-      "https://static.markaz.app/pakistan/products/1675-46-641042-product-2.jpg",
-      "https://static.markaz.app/pakistan/products/1675-46-641042-product-1.jpg#sa-view-1",
-      "https://static.markaz.app/pakistan/products/1675-46-641042-product-2.jpg#sa-view-2",
-      "https://static.markaz.app/pakistan/products/1675-46-641042-product-1.jpg#sa-view-3",
-      "https://static.markaz.app/pakistan/products/1675-46-641042-product-2.jpg#sa-view-4"
+      "https://static.markaz.app/pakistan/products/1675-46-641042-product-1.webp",
+      "https://static.markaz.app/pakistan/products/1675-46-641042-product-2.webp",
+      "https://static.markaz.app/pakistan/products/1675-46-641042-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/1675-46-641042-product-2.webp#sa-view-2",
+      "https://static.markaz.app/pakistan/products/1675-46-641042-product-1.webp#sa-view-3",
+      "https://static.markaz.app/pakistan/products/1675-46-641042-product-2.webp#sa-view-4"
     ],
     "stock": 50,
     "lowStockThreshold": 5,
