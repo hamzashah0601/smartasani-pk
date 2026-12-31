@@ -18,7 +18,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Kitchen Gadgets',
     description: 'Smart appliances, choppers, slicers, and food prep essentials.',
     image: '/images/product_garlic_chopper_1793262566927.jpg',
-    productCount: 38,
+    productCount: 43,
     displayOrder: 1,
     isPublished: true,
     iconName: 'UtensilsCrossed'
@@ -29,7 +29,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Home Decor',
     description: 'Aesthetic ambient lamps, wall accents, and cozy home accessories.',
     image: '/images/banner_home_decor_1793262567058.jpg',
-    productCount: 38,
+    productCount: 43,
     displayOrder: 2,
     isPublished: true,
     iconName: 'Home'
@@ -40,7 +40,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Smart Home',
     description: 'Motion sensors, wireless touch controls, and automated problem solvers.',
     image: '/images/product_motion_sensor_light_1793262566362.jpg',
-    productCount: 38,
+    productCount: 43,
     displayOrder: 3,
     isPublished: true,
     iconName: 'Cpu'
@@ -51,7 +51,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Storage & Organizers',
     description: 'Space-saving racks, spice turntables, and pantry tidying solutions.',
     image: '/images/banner_kitchen_gadgets_1793262565087.jpg',
-    productCount: 38,
+    productCount: 43,
     displayOrder: 4,
     isPublished: true,
     iconName: 'Layers'
@@ -62,7 +62,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Appliances',
     description: 'Compact electric choppers, milk frothers, and handheld sealing tools.',
     image: '/images/product_handheld_sealer_1793262585505.jpg',
-    productCount: 38,
+    productCount: 43,
     displayOrder: 5,
     isPublished: true,
     iconName: 'Zap'
@@ -73,7 +73,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Lighting',
     description: 'Under-cabinet LED strips, night lights, and magnetic emergency bars.',
     image: '/images/product_motion_sensor_light_1793262566362.jpg',
-    productCount: 38,
+    productCount: 43,
     displayOrder: 6,
     isPublished: true,
     iconName: 'Sun'
@@ -84,7 +84,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Bathroom',
     description: 'Water-saving shower heads, toothpaste dispensers, and silicone mats.',
     image: '/images/banner_home_decor_1793262567058.jpg',
-    productCount: 38,
+    productCount: 43,
     displayOrder: 7,
     isPublished: true,
     iconName: 'Droplet'
@@ -95,7 +95,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Office Gadgets',
     description: 'Desk cable managers, ergonomic stands, and cup warmer plates.',
     image: '/images/banner_kitchen_gadgets_1793262565087.jpg',
-    productCount: 38,
+    productCount: 43,
     displayOrder: 8,
     isPublished: true,
     iconName: 'Monitor'
@@ -106,7 +106,7 @@ export const INITIAL_CATEGORIES: CategoryItem[] = [
     name: 'Deals',
     description: 'Super value bundles and clearance discounts on trending gadgets.',
     image: '/images/hero_smart_kitchen_1793262564487.jpg',
-    productCount: 304,
+    productCount: 344,
     displayOrder: 9,
     isPublished: true,
     iconName: 'Tag'
@@ -15098,6 +15098,1966 @@ export const INITIAL_PRODUCTS: Product[] = [
     ],
     "createdAt": "2026-12-30T00:00:00Z",
     "updatedAt": "2026-12-30T00:00:00Z"
+  },
+  {
+    "id": "prod-305",
+    "name": "Stainless Steel Hand Chopper Black Grip Kitchen Tool",
+    "slug": "stainless-steel-hand-chopper-black-grip-kitchen-tool",
+    "category": "kitchen-gadgets",
+    "categoryName": "Kitchen Gadgets",
+    "shortDescription": "A manual stainless steel hand chopper with a black grip for quickly chopping kitchen ingredients.",
+    "description": "A manual stainless steel hand chopper with a black grip for quickly chopping kitchen ingredients. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 985,
+    "compareAtPrice": 1585,
+    "cogs": 685,
+    "sku": "SA-305",
+    "images": [
+      "https://static.markaz.app/pakistan/products/594-47-265506-product-1.jpg",
+      "https://static.markaz.app/pakistan/products/594-47-265506-product-2.jpg",
+      "https://static.markaz.app/pakistan/products/594-47-265506-product-1.jpg#sa-view-1",
+      "https://static.markaz.app/pakistan/products/594-47-265506-product-2.jpg#sa-view-2",
+      "https://static.markaz.app/pakistan/products/594-47-265506-product-1.jpg#sa-view-3",
+      "https://static.markaz.app/pakistan/products/594-47-265506-product-2.jpg#sa-view-4"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v305-std",
+        "name": "Standard",
+        "sku": "SA-305-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Stainless Steel Hand Chopper Black Grip Kitchen Tool",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A manual stainless steel hand chopper with a black grip for quickly chopping kitchen ingredients.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-306",
+    "name": "2-in-1 Dumpling Mould Kit for Samosas & Snacks",
+    "slug": "2-in-1-dumpling-mould-kit-for-samosas-snacks",
+    "category": "kitchen-gadgets",
+    "categoryName": "Kitchen Gadgets",
+    "shortDescription": "A 2-in-1 mould kit for shaping dumplings, samosas, and other stuffed snacks at home.",
+    "description": "A 2-in-1 mould kit for shaping dumplings, samosas, and other stuffed snacks at home. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 987,
+    "compareAtPrice": 1587,
+    "cogs": 687,
+    "sku": "SA-306",
+    "images": [
+      "https://static.markaz.app/pakistan/products/1472-47-593975-product-1.jpeg",
+      "https://static.markaz.app/pakistan/products/1472-47-593975-product-2.webp",
+      "https://static.markaz.app/pakistan/products/1472-47-593975-product-3.webp",
+      "https://static.markaz.app/pakistan/products/1472-47-593975-product-4.webp",
+      "https://static.markaz.app/pakistan/products/1472-47-593975-product-5.webp",
+      "https://static.markaz.app/pakistan/products/1472-47-593975-product-1.jpeg#sa-view-1"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v306-std",
+        "name": "Standard",
+        "sku": "SA-306-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x 2-in-1 Dumpling Mould Kit for Samosas & Snacks",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A 2-in-1 mould kit for shaping dumplings, samosas, and other stuffed snacks at home.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-307",
+    "name": "Yellow Egg Shell Cutter ABS Plastic Kitchen Tool",
+    "slug": "yellow-egg-shell-cutter-abs-plastic-kitchen-tool",
+    "category": "kitchen-gadgets",
+    "categoryName": "Kitchen Gadgets",
+    "shortDescription": "A yellow ABS plastic tool that neatly cuts the tops off eggshells for easy serving.",
+    "description": "A yellow ABS plastic tool that neatly cuts the tops off eggshells for easy serving. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 967,
+    "compareAtPrice": 1567,
+    "cogs": 667,
+    "sku": "SA-307",
+    "images": [
+      "https://static.markaz.app/pakistan/products/594-47-677568-product-1.webp",
+      "https://static.markaz.app/pakistan/products/594-47-677568-product-3.webp",
+      "https://static.markaz.app/pakistan/products/594-47-677568-product-4.webp",
+      "https://static.markaz.app/pakistan/products/594-47-677568-product-5.webp",
+      "https://static.markaz.app/pakistan/products/594-47-677568-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/594-47-677568-product-3.webp#sa-view-2"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v307-std",
+        "name": "Standard",
+        "sku": "SA-307-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Yellow Egg Shell Cutter ABS Plastic Kitchen Tool",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A yellow ABS plastic tool that neatly cuts the tops off eggshells for easy serving.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-308",
+    "name": "White Kabab Maker with 3-Section Mold ABS Plastic",
+    "slug": "white-kabab-maker-with-3-section-mold-abs-plastic",
+    "category": "kitchen-gadgets",
+    "categoryName": "Kitchen Gadgets",
+    "shortDescription": "A white ABS plastic kabab maker with a 3-section mold for evenly shaped kababs.",
+    "description": "A white ABS plastic kabab maker with a 3-section mold for evenly shaped kababs. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 933,
+    "compareAtPrice": 1533,
+    "cogs": 633,
+    "sku": "SA-308",
+    "images": [
+      "https://static.markaz.app/pakistan/products/594-388-423610-product-1.jpg",
+      "https://static.markaz.app/pakistan/products/594-388-423610-product-2.jpg",
+      "https://static.markaz.app/pakistan/products/594-388-423610-product-1.jpg#sa-view-1",
+      "https://static.markaz.app/pakistan/products/594-388-423610-product-2.jpg#sa-view-2",
+      "https://static.markaz.app/pakistan/products/594-388-423610-product-1.jpg#sa-view-3",
+      "https://static.markaz.app/pakistan/products/594-388-423610-product-2.jpg#sa-view-4"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v308-std",
+        "name": "Standard",
+        "sku": "SA-308-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x White Kabab Maker with 3-Section Mold ABS Plastic",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A white ABS plastic kabab maker with a 3-section mold for evenly shaped kababs.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-309",
+    "name": "Multicolor Measuring Spoons Set for Kitchen Use",
+    "slug": "multicolor-measuring-spoons-set-for-kitchen-use",
+    "category": "kitchen-gadgets",
+    "categoryName": "Kitchen Gadgets",
+    "shortDescription": "A multicolor set of measuring spoons for accurate everyday cooking and baking measurements.",
+    "description": "A multicolor set of measuring spoons for accurate everyday cooking and baking measurements. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 987,
+    "compareAtPrice": 1587,
+    "cogs": 687,
+    "sku": "SA-309",
+    "images": [
+      "https://static.markaz.app/pakistan/products/594-47-265501-product-1.jpg",
+      "https://static.markaz.app/pakistan/products/594-47-265501-product-2.jpg",
+      "https://static.markaz.app/pakistan/products/594-47-265501-product-3.jpg",
+      "https://static.markaz.app/pakistan/products/594-47-265501-product-4.jpg",
+      "https://static.markaz.app/pakistan/products/594-47-265501-product-1.jpg#sa-view-1",
+      "https://static.markaz.app/pakistan/products/594-47-265501-product-2.jpg#sa-view-2"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v309-std",
+        "name": "Standard",
+        "sku": "SA-309-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Multicolor Measuring Spoons Set for Kitchen Use",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A multicolor set of measuring spoons for accurate everyday cooking and baking measurements.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-310",
+    "name": "Ramadan Kareem Moon Hanging Wall Art",
+    "slug": "ramadan-kareem-moon-hanging-wall-art",
+    "category": "home-decor",
+    "categoryName": "Home Decor",
+    "shortDescription": "A hanging crescent moon wall decoration with Ramadan Kareem styling for festive home decor.",
+    "description": "A hanging crescent moon wall decoration with Ramadan Kareem styling for festive home decor. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 883,
+    "compareAtPrice": 1483,
+    "cogs": 583,
+    "sku": "SA-310",
+    "images": [
+      "https://static.markaz.app/pakistan/products/3598-275-MZ3598200348DOTZ-797235001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3598-275-MZ3598200348DOTZ-797235001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/3598-275-MZ3598200348DOTZ-797235001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/3598-275-MZ3598200348DOTZ-797235001-product-2.webp#sa-view-2",
+      "https://static.markaz.app/pakistan/products/3598-275-MZ3598200348DOTZ-797235001-product-1.webp#sa-view-3",
+      "https://static.markaz.app/pakistan/products/3598-275-MZ3598200348DOTZ-797235001-product-2.webp#sa-view-4"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v310-std",
+        "name": "Standard",
+        "sku": "SA-310-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Ramadan Kareem Moon Hanging Wall Art",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A hanging crescent moon wall decoration with Ramadan Kareem styling for festive home decor.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-311",
+    "name": "Glow In Dark Star Wall Stickers 100 Pcs Silicone",
+    "slug": "glow-in-dark-star-wall-stickers-100-pcs-silicone",
+    "category": "home-decor",
+    "categoryName": "Home Decor",
+    "shortDescription": "A pack of 100 glow-in-the-dark star stickers for decorating bedroom walls and ceilings.",
+    "description": "A pack of 100 glow-in-the-dark star stickers for decorating bedroom walls and ceilings. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 974,
+    "compareAtPrice": 1574,
+    "cogs": 674,
+    "sku": "SA-311",
+    "images": [
+      "https://static.markaz.app/pakistan/products/594-184-299346-product-1.jpg",
+      "https://static.markaz.app/pakistan/products/594-184-299346-product-2.jpg",
+      "https://static.markaz.app/pakistan/products/594-184-299346-product-3.jpg",
+      "https://static.markaz.app/pakistan/products/594-184-299346-product-1.jpg#sa-view-1",
+      "https://static.markaz.app/pakistan/products/594-184-299346-product-2.jpg#sa-view-2",
+      "https://static.markaz.app/pakistan/products/594-184-299346-product-3.jpg#sa-view-3"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v311-std",
+        "name": "Standard",
+        "sku": "SA-311-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Glow In Dark Star Wall Stickers 100 Pcs Silicone",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A pack of 100 glow-in-the-dark star stickers for decorating bedroom walls and ceilings.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-312",
+    "name": "Pine Rose Flowers Mini Plant",
+    "slug": "pine-rose-flowers-mini-plant",
+    "category": "home-decor",
+    "categoryName": "Home Decor",
+    "shortDescription": "A small decorative mini plant with pine rose flowers for tables and shelves.",
+    "description": "A small decorative mini plant with pine rose flowers for tables and shelves. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 858,
+    "compareAtPrice": 1458,
+    "cogs": 558,
+    "sku": "SA-312",
+    "images": [
+      "https://static.markaz.app/pakistan/products/3598-417-MZ3598200436DOTZ-798047001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3598-417-MZ3598200436DOTZ-798047001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/3598-417-MZ3598200436DOTZ-798047001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/3598-417-MZ3598200436DOTZ-798047001-product-2.webp#sa-view-2",
+      "https://static.markaz.app/pakistan/products/3598-417-MZ3598200436DOTZ-798047001-product-1.webp#sa-view-3",
+      "https://static.markaz.app/pakistan/products/3598-417-MZ3598200436DOTZ-798047001-product-2.webp#sa-view-4"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v312-std",
+        "name": "Standard",
+        "sku": "SA-312-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Pine Rose Flowers Mini Plant",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A small decorative mini plant with pine rose flowers for tables and shelves.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-313",
+    "name": "Golden Greek Key Wall Sticker Set 12 Pcs Modern Decor",
+    "slug": "golden-greek-key-wall-sticker-set-12-pcs-modern-decor",
+    "category": "home-decor",
+    "categoryName": "Home Decor",
+    "shortDescription": "A set of 12 golden Greek key wall stickers for adding a modern decorative border.",
+    "description": "A set of 12 golden Greek key wall stickers for adding a modern decorative border. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 828,
+    "compareAtPrice": 1428,
+    "cogs": 528,
+    "sku": "SA-313",
+    "images": [
+      "https://static.markaz.app/pakistan/products/1367-275-468705-product-1.png",
+      "https://static.markaz.app/pakistan/products/1367-275-468705-product-2.png",
+      "https://static.markaz.app/pakistan/products/1367-275-468705-product-3.jpeg",
+      "https://static.markaz.app/pakistan/products/1367-275-468705-product-4.jpeg",
+      "https://static.markaz.app/pakistan/products/1367-275-468705-product-1.png#sa-view-1",
+      "https://static.markaz.app/pakistan/products/1367-275-468705-product-2.png#sa-view-2"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v313-std",
+        "name": "Standard",
+        "sku": "SA-313-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Golden Greek Key Wall Sticker Set 12 Pcs Modern Decor",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A set of 12 golden Greek key wall stickers for adding a modern decorative border.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-314",
+    "name": "3D Brick Wall Sticker Set Brown Marble Texture",
+    "slug": "3d-brick-wall-sticker-set-brown-marble-texture",
+    "category": "home-decor",
+    "categoryName": "Home Decor",
+    "shortDescription": "3D brick wall stickers with a brown marble texture for a quick wall makeover.",
+    "description": "3D brick wall stickers with a brown marble texture for a quick wall makeover. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 953,
+    "compareAtPrice": 1553,
+    "cogs": 653,
+    "sku": "SA-314",
+    "images": [
+      "https://static.markaz.app/pakistan/products/532-275-449981-product-1.jpg",
+      "https://static.markaz.app/pakistan/products/532-275-449981-product-2.jpg",
+      "https://static.markaz.app/pakistan/products/532-275-449981-product-1.jpg#sa-view-1",
+      "https://static.markaz.app/pakistan/products/532-275-449981-product-2.jpg#sa-view-2",
+      "https://static.markaz.app/pakistan/products/532-275-449981-product-1.jpg#sa-view-3",
+      "https://static.markaz.app/pakistan/products/532-275-449981-product-2.jpg#sa-view-4"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v314-std",
+        "name": "Standard",
+        "sku": "SA-314-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x 3D Brick Wall Sticker Set Brown Marble Texture",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "3D brick wall stickers with a brown marble texture for a quick wall makeover.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-315",
+    "name": "Reusable Mouse Trap Black Spring Loaded Plastic",
+    "slug": "reusable-mouse-trap-black-spring-loaded-plastic",
+    "category": "smart-home",
+    "categoryName": "Smart Home",
+    "shortDescription": "A reusable black spring-loaded plastic mouse trap for home pest control.",
+    "description": "A reusable black spring-loaded plastic mouse trap for home pest control. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 897,
+    "compareAtPrice": 1497,
+    "cogs": 597,
+    "sku": "SA-315",
+    "images": [
+      "https://static.markaz.app/pakistan/products/1472-46-675393-product-1.webp",
+      "https://static.markaz.app/pakistan/products/1472-46-675393-product-2.webp",
+      "https://static.markaz.app/pakistan/products/1472-46-675393-product-3.webp",
+      "https://static.markaz.app/pakistan/products/1472-46-675393-product-5.webp",
+      "https://static.markaz.app/pakistan/products/1472-46-675393-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/1472-46-675393-product-2.webp#sa-view-2"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v315-std",
+        "name": "Standard",
+        "sku": "SA-315-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Reusable Mouse Trap Black Spring Loaded Plastic",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A reusable black spring-loaded plastic mouse trap for home pest control.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-316",
+    "name": "Self-Adhesive Window Net/Mesh Repair Tape 2 Meter",
+    "slug": "self-adhesive-window-net-mesh-repair-tape-2-meter",
+    "category": "smart-home",
+    "categoryName": "Smart Home",
+    "shortDescription": "A 2-meter self-adhesive tape for repairing torn window nets and mesh screens.",
+    "description": "A 2-meter self-adhesive tape for repairing torn window nets and mesh screens. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 913,
+    "compareAtPrice": 1513,
+    "cogs": 613,
+    "sku": "SA-316",
+    "images": [
+      "https://static.markaz.app/pakistan/products/3054-46-MZ3054200009CLWE-789360001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3054-46-MZ3054200009CLWE-789360001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/3054-46-MZ3054200009CLWE-789360001-product-4.webp",
+      "https://static.markaz.app/pakistan/products/3054-46-MZ3054200009CLWE-789360001-product-5.webp",
+      "https://static.markaz.app/pakistan/products/3054-46-MZ3054200009CLWE-789360001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/3054-46-MZ3054200009CLWE-789360001-product-2.webp#sa-view-2"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v316-std",
+        "name": "Standard",
+        "sku": "SA-316-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Self-Adhesive Window Net/Mesh Repair Tape 2 Meter",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A 2-meter self-adhesive tape for repairing torn window nets and mesh screens.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-317",
+    "name": "Automatic Toothpick Dispenser Dark Blue Plastic 150pcs",
+    "slug": "automatic-toothpick-dispenser-dark-blue-plastic-150pcs",
+    "category": "smart-home",
+    "categoryName": "Smart Home",
+    "shortDescription": "A dark blue automatic toothpick dispenser that holds up to 150 toothpicks.",
+    "description": "A dark blue automatic toothpick dispenser that holds up to 150 toothpicks. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 880,
+    "compareAtPrice": 1480,
+    "cogs": 580,
+    "sku": "SA-317",
+    "images": [
+      "https://static.markaz.app/pakistan/products/594-47-366410-product-3.jpg",
+      "https://static.markaz.app/pakistan/products/594-47-366410-product-4.jpg",
+      "https://static.markaz.app/pakistan/products/594-47-366410-product-595.webp",
+      "https://static.markaz.app/pakistan/products/594-47-366410-product-3.jpg#sa-view-1",
+      "https://static.markaz.app/pakistan/products/594-47-366410-product-4.jpg#sa-view-2",
+      "https://static.markaz.app/pakistan/products/594-47-366410-product-595.webp#sa-view-3"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v317-std",
+        "name": "Standard",
+        "sku": "SA-317-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Automatic Toothpick Dispenser Dark Blue Plastic 150pcs",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A dark blue automatic toothpick dispenser that holds up to 150 toothpicks.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-318",
+    "name": "Rotating Child Safety Cabinet Door Lock",
+    "slug": "rotating-child-safety-cabinet-door-lock",
+    "category": "smart-home",
+    "categoryName": "Smart Home",
+    "shortDescription": "A rotating child safety lock that helps keep cabinet doors closed around children.",
+    "description": "A rotating child safety lock that helps keep cabinet doors closed around children. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 971,
+    "compareAtPrice": 1571,
+    "cogs": 671,
+    "sku": "SA-318",
+    "images": [
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200235GNHD-797998001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200235GNHD-797998001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200235GNHD-797998001-product-3.webp",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200235GNHD-797998001-product-4.webp",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200235GNHD-797998001-product-5.webp",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200235GNHD-797998001-product-1.webp#sa-view-1"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v318-std",
+        "name": "Standard",
+        "sku": "SA-318-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Rotating Child Safety Cabinet Door Lock",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A rotating child safety lock that helps keep cabinet doors closed around children.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-319",
+    "name": "Beeswax Furniture Polish Wax 80g Natural Shine",
+    "slug": "beeswax-furniture-polish-wax-80g-natural-shine",
+    "category": "smart-home",
+    "categoryName": "Smart Home",
+    "shortDescription": "An 80g beeswax furniture polish that gives wooden furniture a natural shine.",
+    "description": "An 80g beeswax furniture polish that gives wooden furniture a natural shine. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 958,
+    "compareAtPrice": 1558,
+    "cogs": 658,
+    "sku": "SA-319",
+    "images": [
+      "https://static.markaz.app/pakistan/products/594-46-516181-product-1.jpg",
+      "https://static.markaz.app/pakistan/products/594-46-516181-product-2.jpg",
+      "https://static.markaz.app/pakistan/products/594-46-516181-product-3.jpg",
+      "https://static.markaz.app/pakistan/products/594-46-516181-product-4.jpg",
+      "https://static.markaz.app/pakistan/products/594-46-516181-product-1.jpg#sa-view-1",
+      "https://static.markaz.app/pakistan/products/594-46-516181-product-2.jpg#sa-view-2"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v319-std",
+        "name": "Standard",
+        "sku": "SA-319-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Beeswax Furniture Polish Wax 80g Natural Shine",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "An 80g beeswax furniture polish that gives wooden furniture a natural shine.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-320",
+    "name": "Weekly AM PM Pill Organizer Tray Storage Box",
+    "slug": "weekly-am-pm-pill-organizer-tray-storage-box",
+    "category": "storage-organizers",
+    "categoryName": "Storage & Organizers",
+    "shortDescription": "A weekly pill organizer tray with separate AM and PM compartments for daily medicine.",
+    "description": "A weekly pill organizer tray with separate AM and PM compartments for daily medicine. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 902,
+    "compareAtPrice": 1502,
+    "cogs": 602,
+    "sku": "SA-320",
+    "images": [
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200335GNHD-798161001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200335GNHD-798161001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200335GNHD-798161001-product-3.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200335GNHD-798161001-product-4.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200335GNHD-798161001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200335GNHD-798161001-product-2.webp#sa-view-2"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v320-std",
+        "name": "Standard",
+        "sku": "SA-320-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Weekly AM PM Pill Organizer Tray Storage Box",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A weekly pill organizer tray with separate AM and PM compartments for daily medicine.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-321",
+    "name": "Large Foldable Pop Up Mesh Laundry Storage Basket",
+    "slug": "large-foldable-pop-up-mesh-laundry-storage-basket",
+    "category": "storage-organizers",
+    "categoryName": "Storage & Organizers",
+    "shortDescription": "A large foldable pop-up mesh basket for storing and carrying laundry.",
+    "description": "A large foldable pop-up mesh basket for storing and carrying laundry. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 938,
+    "compareAtPrice": 1538,
+    "cogs": 638,
+    "sku": "SA-321",
+    "images": [
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200336GNHD-798163001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200336GNHD-798163001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200336GNHD-798163001-product-3.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200336GNHD-798163001-product-4.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200336GNHD-798163001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200336GNHD-798163001-product-2.webp#sa-view-2"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v321-std",
+        "name": "Standard",
+        "sku": "SA-321-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Large Foldable Pop Up Mesh Laundry Storage Basket",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A large foldable pop-up mesh basket for storing and carrying laundry.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-322",
+    "name": "Premium Non-Woven Suit Cover Bag Waterproof Dust Proof",
+    "slug": "premium-non-woven-suit-cover-bag-waterproof-dust-proof",
+    "category": "storage-organizers",
+    "categoryName": "Storage & Organizers",
+    "shortDescription": "A premium non-woven suit cover bag that protects clothes from dust and moisture.",
+    "description": "A premium non-woven suit cover bag that protects clothes from dust and moisture. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 898,
+    "compareAtPrice": 1498,
+    "cogs": 598,
+    "sku": "SA-322",
+    "images": [
+      "https://static.markaz.app/pakistan/products/571-99-313756-product-1.jpeg",
+      "https://static.markaz.app/pakistan/products/571-99-313756-product-2.jpeg",
+      "https://static.markaz.app/pakistan/products/571-99-313756-product-1.jpeg#sa-view-1",
+      "https://static.markaz.app/pakistan/products/571-99-313756-product-2.jpeg#sa-view-2",
+      "https://static.markaz.app/pakistan/products/571-99-313756-product-1.jpeg#sa-view-3",
+      "https://static.markaz.app/pakistan/products/571-99-313756-product-2.jpeg#sa-view-4"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v322-std",
+        "name": "Standard",
+        "sku": "SA-322-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Premium Non-Woven Suit Cover Bag Waterproof Dust Proof",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A premium non-woven suit cover bag that protects clothes from dust and moisture.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-323",
+    "name": "Plastic Storage Basket with Cutout Flower Design",
+    "slug": "plastic-storage-basket-with-cutout-flower-design",
+    "category": "storage-organizers",
+    "categoryName": "Storage & Organizers",
+    "shortDescription": "A plastic storage basket with a cutout flower design for organizing household items.",
+    "description": "A plastic storage basket with a cutout flower design for organizing household items. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 948,
+    "compareAtPrice": 1548,
+    "cogs": 648,
+    "sku": "SA-323",
+    "images": [
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200215GNHD-797965001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200215GNHD-797965001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200215GNHD-797965001-product-3.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200215GNHD-797965001-product-4.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200215GNHD-797965001-product-5.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200215GNHD-797965001-product-6.webp"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v323-std",
+        "name": "Standard",
+        "sku": "SA-323-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Plastic Storage Basket with Cutout Flower Design",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A plastic storage basket with a cutout flower design for organizing household items.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-324",
+    "name": "Small Portable Jewellery Organizer Case",
+    "slug": "small-portable-jewellery-organizer-case",
+    "category": "storage-organizers",
+    "categoryName": "Storage & Organizers",
+    "shortDescription": "A small portable case for organizing and carrying jewellery safely.",
+    "description": "A small portable case for organizing and carrying jewellery safely. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 948,
+    "compareAtPrice": 1548,
+    "cogs": 648,
+    "sku": "SA-324",
+    "images": [
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200227GNHD-797985001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200227GNHD-797985001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200227GNHD-797985001-product-3.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200227GNHD-797985001-product-4.webp",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200227GNHD-797985001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/5197-377-MZ5197200227GNHD-797985001-product-2.webp#sa-view-2"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v324-std",
+        "name": "Standard",
+        "sku": "SA-324-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Small Portable Jewellery Organizer Case",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A small portable case for organizing and carrying jewellery safely.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-325",
+    "name": "Snap Button Machine for Home Sewing Pakistan",
+    "slug": "snap-button-machine-for-home-sewing-pakistan",
+    "category": "appliances",
+    "categoryName": "Appliances",
+    "shortDescription": "A manual snap button machine for attaching snap buttons during home sewing.",
+    "description": "A manual snap button machine for attaching snap buttons during home sewing. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 987,
+    "compareAtPrice": 1587,
+    "cogs": 687,
+    "sku": "SA-325",
+    "images": [
+      "https://static.markaz.app/pakistan/products/511-46-296546-product-1.jpeg",
+      "https://static.markaz.app/pakistan/products/511-46-296546-product-2.jpeg",
+      "https://static.markaz.app/pakistan/products/511-46-296546-product-3.jpeg",
+      "https://static.markaz.app/pakistan/products/511-46-296546-product-4.jpeg",
+      "https://static.markaz.app/pakistan/products/511-46-296546-product-5.jpeg",
+      "https://static.markaz.app/pakistan/products/511-46-296546-product-6.jpeg"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v325-std",
+        "name": "Standard",
+        "sku": "SA-325-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Snap Button Machine for Home Sewing Pakistan",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A manual snap button machine for attaching snap buttons during home sewing.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-326",
+    "name": "Steel Sewing Awl Black High Grade Steel",
+    "slug": "steel-sewing-awl-black-high-grade-steel",
+    "category": "appliances",
+    "categoryName": "Appliances",
+    "shortDescription": "A black high-grade steel sewing awl for stitching thick materials like leather.",
+    "description": "A black high-grade steel sewing awl for stitching thick materials like leather. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 917,
+    "compareAtPrice": 1517,
+    "cogs": 617,
+    "sku": "SA-326",
+    "images": [
+      "https://static.markaz.app/pakistan/products/594-125-299326-product-1.jpg",
+      "https://static.markaz.app/pakistan/products/594-125-299326-product-2.jpg",
+      "https://static.markaz.app/pakistan/products/594-125-299326-product-3.jpg",
+      "https://static.markaz.app/pakistan/products/594-125-299326-product-4.jpg",
+      "https://static.markaz.app/pakistan/products/594-125-299326-product-1.jpg#sa-view-1",
+      "https://static.markaz.app/pakistan/products/594-125-299326-product-2.jpg#sa-view-2"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v326-std",
+        "name": "Standard",
+        "sku": "SA-326-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Steel Sewing Awl Black High Grade Steel",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A black high-grade steel sewing awl for stitching thick materials like leather.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-327",
+    "name": "180 ml Manual Glass Salt and Pepper Grinder 1 Piece",
+    "slug": "180-ml-manual-glass-salt-and-pepper-grinder-1-piece",
+    "category": "appliances",
+    "categoryName": "Appliances",
+    "shortDescription": "A 180 ml manual glass grinder for freshly grinding salt or pepper.",
+    "description": "A 180 ml manual glass grinder for freshly grinding salt or pepper. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 993,
+    "compareAtPrice": 1593,
+    "cogs": 693,
+    "sku": "SA-327",
+    "images": [
+      "https://static.markaz.app/pakistan/products/5197-47-MZ5197200033GNHD-797718001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/5197-47-MZ5197200033GNHD-797718001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/5197-47-MZ5197200033GNHD-797718001-product-3.webp",
+      "https://static.markaz.app/pakistan/products/5197-47-MZ5197200033GNHD-797718001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/5197-47-MZ5197200033GNHD-797718001-product-2.webp#sa-view-2",
+      "https://static.markaz.app/pakistan/products/5197-47-MZ5197200033GNHD-797718001-product-3.webp#sa-view-3"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v327-std",
+        "name": "Standard",
+        "sku": "SA-327-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x 180 ml Manual Glass Salt and Pepper Grinder 1 Piece",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A 180 ml manual glass grinder for freshly grinding salt or pepper.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-328",
+    "name": "Tap Water Purifier Attachment for Home Kitchen Sink",
+    "slug": "tap-water-purifier-attachment-for-home-kitchen-sink",
+    "category": "appliances",
+    "categoryName": "Appliances",
+    "shortDescription": "A tap-mounted water purifier attachment for a home kitchen sink.",
+    "description": "A tap-mounted water purifier attachment for a home kitchen sink. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 997,
+    "compareAtPrice": 1597,
+    "cogs": 697,
+    "sku": "SA-328",
+    "images": [
+      "https://static.markaz.app/pakistan/products/3157-46-MZ3157200207AAOESE-797975001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3157-46-MZ3157200207AAOESE-797975001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/3157-46-MZ3157200207AAOESE-797975001-product-3.webp",
+      "https://static.markaz.app/pakistan/products/3157-46-MZ3157200207AAOESE-797975001-product-4.webp",
+      "https://static.markaz.app/pakistan/products/3157-46-MZ3157200207AAOESE-797975001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/3157-46-MZ3157200207AAOESE-797975001-product-2.webp#sa-view-2"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v328-std",
+        "name": "Standard",
+        "sku": "SA-328-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Tap Water Purifier Attachment for Home Kitchen Sink",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A tap-mounted water purifier attachment for a home kitchen sink.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-329",
+    "name": "Reusable ABS Callus Remover for Healthy Feet",
+    "slug": "reusable-abs-callus-remover-for-healthy-feet",
+    "category": "appliances",
+    "categoryName": "Appliances",
+    "shortDescription": "A reusable ABS callus remover for smoothing rough skin on the feet.",
+    "description": "A reusable ABS callus remover for smoothing rough skin on the feet. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 868,
+    "compareAtPrice": 1468,
+    "cogs": 568,
+    "sku": "SA-329",
+    "images": [
+      "https://static.markaz.app/pakistan/products/1338-241-639800-product-1.webp",
+      "https://static.markaz.app/pakistan/products/1338-241-639800-product-2.webp",
+      "https://static.markaz.app/pakistan/products/1338-241-639800-product-3.webp",
+      "https://static.markaz.app/pakistan/products/1338-241-639800-product-4.webp",
+      "https://static.markaz.app/pakistan/products/1338-241-639800-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/1338-241-639800-product-2.webp#sa-view-2"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v329-std",
+        "name": "Standard",
+        "sku": "SA-329-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Reusable ABS Callus Remover for Healthy Feet",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A reusable ABS callus remover for smoothing rough skin on the feet.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-330",
+    "name": "Multicolor Mini Keychain Lights with Bunny Design",
+    "slug": "multicolor-mini-keychain-lights-with-bunny-design",
+    "category": "lighting",
+    "categoryName": "Lighting",
+    "shortDescription": "Multicolor mini keychain lights with a cute bunny design for portable light.",
+    "description": "Multicolor mini keychain lights with a cute bunny design for portable light. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 898,
+    "compareAtPrice": 1498,
+    "cogs": 598,
+    "sku": "SA-330",
+    "images": [
+      "https://static.markaz.app/pakistan/products/1165-408-693414-product-1.webp",
+      "https://static.markaz.app/pakistan/products/1165-408-693414-product-2.webp",
+      "https://static.markaz.app/pakistan/products/1165-408-693414-product-3.webp",
+      "https://static.markaz.app/pakistan/products/1165-408-693414-product-4.webp",
+      "https://static.markaz.app/pakistan/products/1165-408-693414-product-5.webp",
+      "https://static.markaz.app/pakistan/products/1165-408-693414-product-6.webp"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v330-std",
+        "name": "Standard",
+        "sku": "SA-330-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Multicolor Mini Keychain Lights with Bunny Design",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "Multicolor mini keychain lights with a cute bunny design for portable light.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-331",
+    "name": "7 Color Flasher Bike Light for Pakistani Riders",
+    "slug": "7-color-flasher-bike-light-for-pakistani-riders",
+    "category": "lighting",
+    "categoryName": "Lighting",
+    "shortDescription": "A 7-color flashing bike light for added visibility and style for riders.",
+    "description": "A 7-color flashing bike light for added visibility and style for riders. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 958,
+    "compareAtPrice": 1558,
+    "cogs": 658,
+    "sku": "SA-331",
+    "images": [
+      "https://static.markaz.app/pakistan/products/532-192-349252-product-1.jpg",
+      "https://static.markaz.app/pakistan/products/532-192-349252-product-2.jpg",
+      "https://static.markaz.app/pakistan/products/532-192-349252-product-3.jpg",
+      "https://static.markaz.app/pakistan/products/532-192-349252-product-1.jpg#sa-view-1",
+      "https://static.markaz.app/pakistan/products/532-192-349252-product-2.jpg#sa-view-2",
+      "https://static.markaz.app/pakistan/products/532-192-349252-product-3.jpg#sa-view-3"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v331-std",
+        "name": "Standard",
+        "sku": "SA-331-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x 7 Color Flasher Bike Light for Pakistani Riders",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A 7-color flashing bike light for added visibility and style for riders.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-332",
+    "name": "5 Pcs Led Light Arrow Rocket Helicopter",
+    "slug": "5-pcs-led-light-arrow-rocket-helicopter",
+    "category": "lighting",
+    "categoryName": "Lighting",
+    "shortDescription": "A pack of 5 LED light arrow rocket helicopter toys that light up when launched.",
+    "description": "A pack of 5 LED light arrow rocket helicopter toys that light up when launched. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 918,
+    "compareAtPrice": 1518,
+    "cogs": 618,
+    "sku": "SA-332",
+    "images": [
+      "https://static.markaz.app/pakistan/products/57-28895-155746-product-1.jpeg",
+      "https://static.markaz.app/pakistan/products/57-28895-155746-product-1.jpeg#sa-view-1",
+      "https://static.markaz.app/pakistan/products/57-28895-155746-product-1.jpeg#sa-view-2",
+      "https://static.markaz.app/pakistan/products/57-28895-155746-product-1.jpeg#sa-view-3",
+      "https://static.markaz.app/pakistan/products/57-28895-155746-product-1.jpeg#sa-view-4",
+      "https://static.markaz.app/pakistan/products/57-28895-155746-product-1.jpeg#sa-view-5"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v332-std",
+        "name": "Standard",
+        "sku": "SA-332-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x 5 Pcs Led Light Arrow Rocket Helicopter",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A pack of 5 LED light arrow rocket helicopter toys that light up when launched.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-333",
+    "name": "Universal Flashlight Red Blue ABS Plastic Pakistan",
+    "slug": "universal-flashlight-red-blue-abs-plastic-pakistan",
+    "category": "lighting",
+    "categoryName": "Lighting",
+    "shortDescription": "A red and blue ABS plastic universal flashlight for everyday use.",
+    "description": "A red and blue ABS plastic universal flashlight for everyday use. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 947,
+    "compareAtPrice": 1547,
+    "cogs": 647,
+    "sku": "SA-333",
+    "images": [
+      "https://static.markaz.app/pakistan/products/1155-192-461660-product-1.jpg",
+      "https://static.markaz.app/pakistan/products/1155-192-461660-product-2.jpg",
+      "https://static.markaz.app/pakistan/products/1155-192-461660-product-3.jpg",
+      "https://static.markaz.app/pakistan/products/1155-192-461660-product-1.jpg#sa-view-1",
+      "https://static.markaz.app/pakistan/products/1155-192-461660-product-2.jpg#sa-view-2",
+      "https://static.markaz.app/pakistan/products/1155-192-461660-product-3.jpg#sa-view-3"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v333-std",
+        "name": "Standard",
+        "sku": "SA-333-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Universal Flashlight Red Blue ABS Plastic Pakistan",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A red and blue ABS plastic universal flashlight for everyday use.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-334",
+    "name": "LED Wheel Lights Blue Red Green Yellow for Bikes Cars",
+    "slug": "led-wheel-lights-blue-red-green-yellow-for-bikes-cars",
+    "category": "lighting",
+    "categoryName": "Lighting",
+    "shortDescription": "Multicolor LED wheel lights in blue, red, green, and yellow for bikes and cars.",
+    "description": "Multicolor LED wheel lights in blue, red, green, and yellow for bikes and cars. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 933,
+    "compareAtPrice": 1533,
+    "cogs": 633,
+    "sku": "SA-334",
+    "images": [
+      "https://static.markaz.app/pakistan/products/1155-192-391072-product-1.jpg",
+      "https://static.markaz.app/pakistan/products/1155-192-391072-product-2.jpg",
+      "https://static.markaz.app/pakistan/products/1155-192-391072-product-3.jpg",
+      "https://static.markaz.app/pakistan/products/1155-192-391072-product-4.jpg",
+      "https://static.markaz.app/pakistan/products/1155-192-391072-product-5.jpg",
+      "https://static.markaz.app/pakistan/products/1155-192-391072-product-6.jpg"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v334-std",
+        "name": "Standard",
+        "sku": "SA-334-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x LED Wheel Lights Blue Red Green Yellow for Bikes Cars",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "Multicolor LED wheel lights in blue, red, green, and yellow for bikes and cars.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-335",
+    "name": "Luxury Wall Mounted Soap Holder with Drain Tray for Shower",
+    "slug": "luxury-wall-mounted-soap-holder-with-drain-tray-for-shower",
+    "category": "bathroom",
+    "categoryName": "Bathroom",
+    "shortDescription": "A wall-mounted soap holder with a drain tray to keep shower soap dry.",
+    "description": "A wall-mounted soap holder with a drain tray to keep shower soap dry. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 967,
+    "compareAtPrice": 1567,
+    "cogs": 667,
+    "sku": "SA-335",
+    "images": [
+      "https://static.markaz.app/pakistan/products/594-50-MZ59400000161OEKI-797935001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/594-50-MZ59400000161OEKI-797935001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/594-50-MZ59400000161OEKI-797935001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/594-50-MZ59400000161OEKI-797935001-product-2.webp#sa-view-2",
+      "https://static.markaz.app/pakistan/products/594-50-MZ59400000161OEKI-797935001-product-1.webp#sa-view-3",
+      "https://static.markaz.app/pakistan/products/594-50-MZ59400000161OEKI-797935001-product-2.webp#sa-view-4"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v335-std",
+        "name": "Standard",
+        "sku": "SA-335-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Luxury Wall Mounted Soap Holder with Drain Tray for Shower",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A wall-mounted soap holder with a drain tray to keep shower soap dry.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-336",
+    "name": "Printed Household Kitchen and Bath Floor Mat",
+    "slug": "printed-household-kitchen-and-bath-floor-mat",
+    "category": "bathroom",
+    "categoryName": "Bathroom",
+    "shortDescription": "A printed floor mat suitable for kitchen and bathroom floors.",
+    "description": "A printed floor mat suitable for kitchen and bathroom floors. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 948,
+    "compareAtPrice": 1548,
+    "cogs": 648,
+    "sku": "SA-336",
+    "images": [
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200194GNHD-797941001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200194GNHD-797941001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200194GNHD-797941001-product-3.webp",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200194GNHD-797941001-product-4.webp",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200194GNHD-797941001-product-5.webp",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200194GNHD-797941001-product-1.webp#sa-view-1"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v336-std",
+        "name": "Standard",
+        "sku": "SA-336-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Printed Household Kitchen and Bath Floor Mat",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A printed floor mat suitable for kitchen and bathroom floors.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-337",
+    "name": "Round Marble Finish Liquid Soap Dispenser",
+    "slug": "round-marble-finish-liquid-soap-dispenser",
+    "category": "bathroom",
+    "categoryName": "Bathroom",
+    "shortDescription": "A round liquid soap dispenser with an elegant marble finish.",
+    "description": "A round liquid soap dispenser with an elegant marble finish. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 993,
+    "compareAtPrice": 1593,
+    "cogs": 693,
+    "sku": "SA-337",
+    "images": [
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200190GNHD-797936001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200190GNHD-797936001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200190GNHD-797936001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200190GNHD-797936001-product-2.webp#sa-view-2",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200190GNHD-797936001-product-1.webp#sa-view-3",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200190GNHD-797936001-product-2.webp#sa-view-4"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v337-std",
+        "name": "Standard",
+        "sku": "SA-337-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Round Marble Finish Liquid Soap Dispenser",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A round liquid soap dispenser with an elegant marble finish.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-338",
+    "name": "Multifunctional Magic Bathroom Floor Wiper",
+    "slug": "multifunctional-magic-bathroom-floor-wiper",
+    "category": "bathroom",
+    "categoryName": "Bathroom",
+    "shortDescription": "A multifunctional bathroom floor wiper for clearing water and cleaning floors.",
+    "description": "A multifunctional bathroom floor wiper for clearing water and cleaning floors. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 948,
+    "compareAtPrice": 1548,
+    "cogs": 648,
+    "sku": "SA-338",
+    "images": [
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200051GNHD-797743001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200051GNHD-797743001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200051GNHD-797743001-product-3.webp",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200051GNHD-797743001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200051GNHD-797743001-product-2.webp#sa-view-2",
+      "https://static.markaz.app/pakistan/products/5197-46-MZ5197200051GNHD-797743001-product-3.webp#sa-view-3"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v338-std",
+        "name": "Standard",
+        "sku": "SA-338-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Multifunctional Magic Bathroom Floor Wiper",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A multifunctional bathroom floor wiper for clearing water and cleaning floors.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-339",
+    "name": "Compact Plastic Bathroom Stool with Carry Opening",
+    "slug": "compact-plastic-bathroom-stool-with-carry-opening",
+    "category": "bathroom",
+    "categoryName": "Bathroom",
+    "shortDescription": "A compact plastic bathroom stool with a carry opening for easy moving.",
+    "description": "A compact plastic bathroom stool with a carry opening for easy moving. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 993,
+    "compareAtPrice": 1593,
+    "cogs": 693,
+    "sku": "SA-339",
+    "images": [
+      "https://static.markaz.app/pakistan/products/5197-50-MZ5197200302GNHD-798111001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/5197-50-MZ5197200302GNHD-798111001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/5197-50-MZ5197200302GNHD-798111001-product-3.webp",
+      "https://static.markaz.app/pakistan/products/5197-50-MZ5197200302GNHD-798111001-product-4.webp",
+      "https://static.markaz.app/pakistan/products/5197-50-MZ5197200302GNHD-798111001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/5197-50-MZ5197200302GNHD-798111001-product-2.webp#sa-view-2"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v339-std",
+        "name": "Standard",
+        "sku": "SA-339-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Compact Plastic Bathroom Stool with Carry Opening",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A compact plastic bathroom stool with a carry opening for easy moving.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-340",
+    "name": "Terra Pencils Dark Line HB 12 Pcs Pakistan",
+    "slug": "terra-pencils-dark-line-hb-12-pcs-pakistan",
+    "category": "office-gadgets",
+    "categoryName": "Office Gadgets",
+    "shortDescription": "A pack of 12 Terra HB pencils with dark lines for writing and drawing.",
+    "description": "A pack of 12 Terra HB pencils with dark lines for writing and drawing. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 888,
+    "compareAtPrice": 1488,
+    "cogs": 588,
+    "sku": "SA-340",
+    "images": [
+      "https://static.markaz.app/pakistan/products/691-397-452601-product-1.jpg",
+      "https://static.markaz.app/pakistan/products/691-397-452601-product-2.jpg",
+      "https://static.markaz.app/pakistan/products/691-397-452601-product-3.jpg",
+      "https://static.markaz.app/pakistan/products/691-397-452601-product-4.jpg",
+      "https://static.markaz.app/pakistan/products/691-397-452601-product-1.jpg#sa-view-1",
+      "https://static.markaz.app/pakistan/products/691-397-452601-product-2.jpg#sa-view-2"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v340-std",
+        "name": "Standard",
+        "sku": "SA-340-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Terra Pencils Dark Line HB 12 Pcs Pakistan",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A pack of 12 Terra HB pencils with dark lines for writing and drawing.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-341",
+    "name": "UV Glow Invisible Pens Multicolor Gift Set",
+    "slug": "uv-glow-invisible-pens-multicolor-gift-set",
+    "category": "office-gadgets",
+    "categoryName": "Office Gadgets",
+    "shortDescription": "A multicolor gift set of UV glow invisible ink pens for fun secret writing.",
+    "description": "A multicolor gift set of UV glow invisible ink pens for fun secret writing. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 818,
+    "compareAtPrice": 1418,
+    "cogs": 518,
+    "sku": "SA-341",
+    "images": [
+      "https://static.markaz.app/pakistan/products/1347-397-670132-product-1.webp",
+      "https://static.markaz.app/pakistan/products/1347-397-670132-product-2.webp",
+      "https://static.markaz.app/pakistan/products/1347-397-670132-product-3.webp",
+      "https://static.markaz.app/pakistan/products/1347-397-670132-product-4.webp",
+      "https://static.markaz.app/pakistan/products/1347-397-670132-product-5.webp",
+      "https://static.markaz.app/pakistan/products/1347-397-670132-product-6.webp"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v341-std",
+        "name": "Standard",
+        "sku": "SA-341-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x UV Glow Invisible Pens Multicolor Gift Set",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A multicolor gift set of UV glow invisible ink pens for fun secret writing.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-342",
+    "name": "3 in 1 LED Laser Pen with Carabiner & LED Light",
+    "slug": "3-in-1-led-laser-pen-with-carabiner-led-light",
+    "category": "office-gadgets",
+    "categoryName": "Office Gadgets",
+    "shortDescription": "A 3-in-1 pen with an LED laser pointer, LED light, and carabiner clip.",
+    "description": "A 3-in-1 pen with an LED laser pointer, LED light, and carabiner clip. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 988,
+    "compareAtPrice": 1588,
+    "cogs": 688,
+    "sku": "SA-342",
+    "images": [
+      "https://static.markaz.app/pakistan/products/1347-397-669829-product-1.webp",
+      "https://static.markaz.app/pakistan/products/1347-397-669829-product-2.webp",
+      "https://static.markaz.app/pakistan/products/1347-397-669829-product-3.webp",
+      "https://static.markaz.app/pakistan/products/1347-397-669829-product-4.webp",
+      "https://static.markaz.app/pakistan/products/1347-397-669829-product-5.webp",
+      "https://static.markaz.app/pakistan/products/1347-397-669829-product-6.webp"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v342-std",
+        "name": "Standard",
+        "sku": "SA-342-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x 3 in 1 LED Laser Pen with Carabiner & LED Light",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A 3-in-1 pen with an LED laser pointer, LED light, and carabiner clip.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-343",
+    "name": "Pink Mini Retractable Measuring Tape with Strap",
+    "slug": "pink-mini-retractable-measuring-tape-with-strap",
+    "category": "office-gadgets",
+    "categoryName": "Office Gadgets",
+    "shortDescription": "A pink mini retractable measuring tape with a strap for quick measurements.",
+    "description": "A pink mini retractable measuring tape with a strap for quick measurements. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 967,
+    "compareAtPrice": 1567,
+    "cogs": 667,
+    "sku": "SA-343",
+    "images": [
+      "https://static.markaz.app/pakistan/products/2674-397-MZ2674200208OKS-787089001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/2674-397-MZ2674200208OKS-787089001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/2674-397-MZ2674200208OKS-787089001-product-3.webp",
+      "https://static.markaz.app/pakistan/products/2674-397-MZ2674200208OKS-787089001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/2674-397-MZ2674200208OKS-787089001-product-2.webp#sa-view-2",
+      "https://static.markaz.app/pakistan/products/2674-397-MZ2674200208OKS-787089001-product-3.webp#sa-view-3"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v343-std",
+        "name": "Standard",
+        "sku": "SA-343-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Pink Mini Retractable Measuring Tape with Strap",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A pink mini retractable measuring tape with a strap for quick measurements.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
+  },
+  {
+    "id": "prod-344",
+    "name": "Net Zipper Pouch Bags Colorful Pencil Case",
+    "slug": "net-zipper-pouch-bags-colorful-pencil-case",
+    "category": "office-gadgets",
+    "categoryName": "Office Gadgets",
+    "shortDescription": "A colorful net zipper pouch that works as a pencil case for stationery.",
+    "description": "A colorful net zipper pouch that works as a pencil case for stationery. Cash on Delivery all over Pakistan, 3-5 working days delivery and 7-day easy return.",
+    "price": 823,
+    "compareAtPrice": 1423,
+    "cogs": 523,
+    "sku": "SA-344",
+    "images": [
+      "https://static.markaz.app/pakistan/products/3617-397-MZ3617200010SWSE-784064001-product-1.webp",
+      "https://static.markaz.app/pakistan/products/3617-397-MZ3617200010SWSE-784064001-product-2.webp",
+      "https://static.markaz.app/pakistan/products/3617-397-MZ3617200010SWSE-784064001-product-3.webp",
+      "https://static.markaz.app/pakistan/products/3617-397-MZ3617200010SWSE-784064001-product-4.webp",
+      "https://static.markaz.app/pakistan/products/3617-397-MZ3617200010SWSE-784064001-product-1.webp#sa-view-1",
+      "https://static.markaz.app/pakistan/products/3617-397-MZ3617200010SWSE-784064001-product-2.webp#sa-view-2"
+    ],
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "variants": [
+      {
+        "id": "v344-std",
+        "name": "Standard",
+        "sku": "SA-344-STD",
+        "stock": 50
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNewArrival": true,
+    "isPublished": true,
+    "supplierName": "Markaz",
+    "specifications": {
+      "Package Includes": "1 x Net Zipper Pouch Bags Colorful Pencil Case",
+      "Delivery": "3-5 working days, Cash on Delivery",
+      "Returns": "7-day easy return"
+    },
+    "features": [
+      "A colorful net zipper pouch that works as a pencil case for stationery.",
+      "Cash on Delivery all over Pakistan",
+      "Free delivery",
+      "7-day easy return"
+    ],
+    "createdAt": "2026-12-31T00:00:00Z",
+    "updatedAt": "2026-12-31T00:00:00Z"
   }
 ];
 
